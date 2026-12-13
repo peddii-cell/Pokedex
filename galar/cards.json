@@ -1,0 +1,1916 @@
+{
+  "groups": [
+    {
+      "page": 1,
+      "name": "Galar – Auftakt"
+    },
+    {
+      "page": 2,
+      "name": "Delion"
+    },
+    {
+      "page": 3,
+      "name": "Hop"
+    },
+    {
+      "page": 4,
+      "name": "Yarro"
+    },
+    {
+      "page": 5,
+      "name": "Kate"
+    },
+    {
+      "page": 6,
+      "name": "Kabu"
+    },
+    {
+      "page": 7,
+      "name": "Saida"
+    },
+    {
+      "page": 8,
+      "name": "Nio"
+    },
+    {
+      "page": 9,
+      "name": "Papella"
+    },
+    {
+      "page": 10,
+      "name": "Betys"
+    },
+    {
+      "page": 11,
+      "name": "Roy"
+    },
+    {
+      "page": 12,
+      "name": "Mel"
+    },
+    {
+      "page": 13,
+      "name": "Mac"
+    },
+    {
+      "page": 14,
+      "name": "Nezz"
+    },
+    {
+      "page": 15,
+      "name": "Mary"
+    },
+    {
+      "page": 16,
+      "name": "Sania & Magnolica"
+    },
+    {
+      "page": 17,
+      "name": "Rose & Olivia"
+    },
+    {
+      "page": 18,
+      "name": "Mastrich & Wulaosu"
+    },
+    {
+      "page": 19,
+      "name": "Sophora & Saverio"
+    },
+    {
+      "page": 20,
+      "name": "Peony & Mila"
+    },
+    {
+      "page": 21,
+      "name": "Galar – Abschluss"
+    },
+    {
+      "page": 22,
+      "name": "Toxel & Riffex"
+    },
+    {
+      "page": 23,
+      "name": "Snomnom, Mottineva & Kubuin"
+    },
+    {
+      "page": 24,
+      "name": "Knapfel & Entwicklungen"
+    },
+    {
+      "page": 25,
+      "name": "Cottomi & Wolly"
+    },
+    {
+      "page": 26,
+      "name": "Kleptifux & Krarmor"
+    },
+    {
+      "page": 27,
+      "name": "Galar-Formen"
+    },
+    {
+      "page": 28,
+      "name": "Katapuldra"
+    },
+    {
+      "page": 29,
+      "name": "Zacian & Zamazenta"
+    },
+    {
+      "page": 30,
+      "name": "Weitere Karten / Zuordnung offen"
+    }
+  ],
+  "cards": [
+    {
+      "id": "886621",
+      "name": "Chimpep",
+      "set": "MEP Black Star Promos",
+      "code": "MEP 052",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/MEP-Black-Star-Promos/Grookey-MEP052",
+      "page": 1,
+      "order": 0
+    },
+    {
+      "id": "886622",
+      "name": "Hopplo",
+      "set": "MEP Black Star Promos",
+      "code": "MEP 053",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/MEP-Black-Star-Promos/Scorbunny-MEP053",
+      "page": 1,
+      "order": 1
+    },
+    {
+      "id": "886623",
+      "name": "Memmeon",
+      "set": "MEP Black Star Promos",
+      "code": "MEP 054",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/MEP-Black-Star-Promos/Sobble-MEP054",
+      "page": 1,
+      "order": 2
+    },
+    {
+      "id": "691928",
+      "name": "Zacian V",
+      "set": "Zenit der Könige",
+      "code": "CRZ GG48",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Crown-Zenith/Zacian-V-CRZGG48",
+      "page": 1,
+      "order": 3
+    },
+    {
+      "id": "691934",
+      "name": "Zamazenta V",
+      "set": "Zenit der Könige Version 2",
+      "code": "CRZ GG54",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Crown-Zenith/Zamazenta-V-V2-CRZGG54",
+      "page": 1,
+      "order": 4
+    },
+    {
+      "id": "512620",
+      "name": "Delion",
+      "set": "Farbenschock Version 2",
+      "code": "VIV 182",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Vivid-Voltage/Leon-V2-VIV182",
+      "page": 2,
+      "order": 0
+    },
+    {
+      "id": "670827",
+      "name": "Glurak",
+      "set": "Verlorener Ursprung",
+      "code": "LOR TG03",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Lost-Origin/Charizard-LORTG03",
+      "page": 2,
+      "order": 1
+    },
+    {
+      "id": "740753",
+      "name": "Durengard",
+      "set": "Paradoxrift Version 2",
+      "code": "PAR 210",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Paradox-Rift/Aegislash-V2-PAR210",
+      "page": 2,
+      "order": 2
+    },
+    {
+      "id": "674368",
+      "name": "Glurak V",
+      "set": "SWSH Black Star Promos",
+      "code": "SWSH 260",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/SWSH-Black-Star-Promos/Charizard-V-SWSH260",
+      "page": 2,
+      "order": 3
+    },
+    {
+      "id": "674369",
+      "name": "Glurak VMAX",
+      "set": "SWSH Black Star Promos",
+      "code": "SWSH 261",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/SWSH-Black-Star-Promos/Charizard-VMAX-SWSH261",
+      "page": 2,
+      "order": 4
+    },
+    {
+      "id": "674370",
+      "name": "Glurak VSTAR",
+      "set": "SWSH Black Star Promos",
+      "code": "SWSH 262",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/SWSH-Black-Star-Promos/Charizard-VSTAR-SWSH262",
+      "page": 2,
+      "order": 5
+    },
+    {
+      "id": "817323",
+      "name": "Hops Wolly",
+      "set": "Reisegefährten Version 2",
+      "code": "JTG 170",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Journey-Together/Hops-Wooloo-V2-JTG170",
+      "page": 3,
+      "order": 0
+    },
+    {
+      "id": "817339",
+      "name": "Hops Zacian ex",
+      "set": "Reisegefährten Version 3",
+      "code": "JTG 186",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Journey-Together/Hops-Zacian-ex-V3-JTG186",
+      "page": 3,
+      "order": 1
+    },
+    {
+      "id": "817288",
+      "name": "Hops Zwollock",
+      "set": "Reisegefährten",
+      "code": "JTG 136",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Journey-Together/Hops-Dubwool-JTG136",
+      "page": 3,
+      "order": 2
+    },
+    {
+      "id": "869848",
+      "name": "Hops Trombork",
+      "set": "Erhabene Helden Version 2",
+      "code": "ASC 237",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Ascended-Heroes/Hops-Trevenant-V2-ASC237",
+      "page": 3,
+      "order": 3
+    },
+    {
+      "id": "817269",
+      "name": "Hops Relaxo",
+      "set": "Reisegefährten",
+      "code": "JTG 117",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Journey-Together/Hops-Snorlax-JTG117",
+      "page": 3,
+      "order": 4
+    },
+    {
+      "id": "769350",
+      "name": "Urgl",
+      "set": "Maskerade im Zwielicht Version 2",
+      "code": "TWM 176",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Twilight-Masquerade/Cramorant-V2-TWM176",
+      "page": 3,
+      "order": 5
+    },
+    {
+      "id": "457378",
+      "name": "Yarro",
+      "set": "Clash der Rebellen Version 2",
+      "code": "RCL 190",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Rebel-Clash/Milo-V2-RCL190",
+      "page": 4,
+      "order": 0
+    },
+    {
+      "id": "658879",
+      "name": "Drapfel",
+      "set": "Astralglanz",
+      "code": "ASR TG02",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Astral-Radiance/Flapple-ASRTG02",
+      "page": 4,
+      "order": 1
+    },
+    {
+      "id": "658904",
+      "name": "Yarro",
+      "set": "Astralglanz",
+      "code": "ASR TG27",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Astral-Radiance/Milo-ASRTG27",
+      "page": 4,
+      "order": 2
+    },
+    {
+      "id": "794584",
+      "name": "Schlapfel",
+      "set": "Stürmische Funken Version 2",
+      "code": "SSP 211",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Surging-Sparks/Appletun-V2-SSP211",
+      "page": 4,
+      "order": 3
+    },
+    {
+      "id": "539443",
+      "name": "Cottomi",
+      "set": "Glänzendes Schicksal Version 2",
+      "code": "SHF SV11",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Eldegoss-V2",
+      "page": 4,
+      "order": 4
+    },
+    {
+      "id": "458253",
+      "name": "Cottomi V",
+      "set": "Clash der Rebellen Version 2",
+      "code": "RCL 176",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Rebel-Clash/Eldegoss-V-V2-RCL176",
+      "page": 4,
+      "order": 5
+    },
+    {
+      "id": "512625",
+      "name": "Kate",
+      "set": "Farbenschock Version 2",
+      "code": "VIV 183",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Vivid-Voltage/Nessa-V2-VIV183",
+      "page": 5,
+      "order": 0
+    },
+    {
+      "id": "670833",
+      "name": "Kate",
+      "set": "Verlorener Ursprung",
+      "code": "LOR TG27",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Lost-Origin/Nessa-LORTG27",
+      "page": 5,
+      "order": 1
+    },
+    {
+      "id": "500200",
+      "name": "Kamalm V",
+      "set": "Weg des Champs Version 2",
+      "code": "CPA 69",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Champions-Path/Drednaw-V-V2-CPA69",
+      "page": 5,
+      "order": 2
+    },
+    {
+      "id": "740789",
+      "name": "Tectass ex",
+      "set": "Paradoxrift Version 3",
+      "code": "PAR 246",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Paradox-Rift/Golisopod-ex-V3-PAR246",
+      "page": 5,
+      "order": 3
+    },
+    {
+      "id": "396737",
+      "name": "Quagsire",
+      "set": "Verborgenes Schicksal",
+      "code": "HIF SV10",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Hidden-Fates/Quagsire-HIFSV10",
+      "page": 5,
+      "order": 4
+    },
+    {
+      "id": "483819",
+      "name": "Kabu",
+      "set": "Flammende Finsternis Version 2",
+      "code": "DAA 186",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Darkness-Ablaze/Kabu-V2-DAA186",
+      "page": 6,
+      "order": 0
+    },
+    {
+      "id": "725279",
+      "name": "Vulnona",
+      "set": "Obsidianflammen Version 2",
+      "code": "OBF 199",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Obsidian-Flames/Ninetales-V2-OBF199",
+      "page": 6,
+      "order": 1
+    },
+    {
+      "id": "670830",
+      "name": "Infernopod V",
+      "set": "Verlorener Ursprung",
+      "code": "LOR TG14",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Lost-Origin/Centiskorch-V-LORTG14",
+      "page": 6,
+      "order": 2
+    },
+    {
+      "id": "674233",
+      "name": "Infernopod VMAX",
+      "set": "Verlorener Ursprung",
+      "code": "LOR TG15",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Lost-Origin/Centiskorch-VMAX-LORTG15",
+      "page": 6,
+      "order": 3
+    },
+    {
+      "id": "674242",
+      "name": "Kabu",
+      "set": "Verlorener Ursprung",
+      "code": "LOR TG26",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Lost-Origin/Kabu-LORTG26",
+      "page": 6,
+      "order": 4
+    },
+    {
+      "id": "733653",
+      "name": "Fukano",
+      "set": "151",
+      "code": "MEW 058",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/151/Growlithe-MEW058",
+      "page": 6,
+      "order": 5
+    },
+    {
+      "id": "918943",
+      "name": "Fukano",
+      "set": "Delta-Herrschaft Version 2",
+      "code": "DLR 106",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Delta-Reign/Growlithe-V2-DLR106",
+      "page": 6,
+      "order": 6
+    },
+    {
+      "id": "512610",
+      "name": "Saida",
+      "set": "Farbenschock Version 2",
+      "code": "VIV 180",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Vivid-Voltage/Bea-V2-VIV180",
+      "page": 7,
+      "order": 0
+    },
+    {
+      "id": "658902",
+      "name": "Saida",
+      "set": "Astralglanz",
+      "code": "ASR TG25",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Astral-Radiance/Bea-ASRTG25",
+      "page": 7,
+      "order": 1
+    },
+    {
+      "id": "658884",
+      "name": "Legios",
+      "set": "Astralglanz",
+      "code": "ASR TG07",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Astral-Radiance/Falinks-ASRTG07",
+      "page": 7,
+      "order": 2
+    },
+    {
+      "id": "658833",
+      "name": "Machomei V",
+      "set": "Astralglanz Version 3",
+      "code": "ASR 172",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Astral-Radiance/Machamp-V-V3-ASR172",
+      "page": 7,
+      "order": 3
+    },
+    {
+      "id": "539963",
+      "name": "Legios V",
+      "set": "Glänzendes Schicksal",
+      "code": "SHF SV115",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Falinks-V-SHFSV115",
+      "page": 7,
+      "order": 4
+    },
+    {
+      "id": "658665",
+      "name": "Machomei VMAX",
+      "set": "Astralglanz Version 1",
+      "code": "ASR 073",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Astral-Radiance/Machamp-VMAX-V1-ASR073",
+      "page": 7,
+      "order": 5
+    },
+    {
+      "id": "483369",
+      "name": "Galar-Lauchzelot",
+      "set": "Flammende Finsternis Version 1",
+      "code": "DAA 98",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Darkness-Ablaze/Galarian-Sirfetchd-V1-DAA98",
+      "page": 7,
+      "order": 6
+    },
+    {
+      "id": "512605",
+      "name": "Nio",
+      "set": "Farbenschock Version 2",
+      "code": "VIV 179",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Vivid-Voltage/Allister-V2-VIV179",
+      "page": 8,
+      "order": 0
+    },
+    {
+      "id": "658901",
+      "name": "Nio",
+      "set": "Astralglanz",
+      "code": "ASR TG24",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Astral-Radiance/Allister-ASRTG24",
+      "page": 8,
+      "order": 1
+    },
+    {
+      "id": "760734",
+      "name": "Gengar ex",
+      "set": "Gewalten der Zeit Version 1",
+      "code": "TEF 104",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Temporal-Forces/Gengar-ex-V1-TEF104",
+      "page": 8,
+      "order": 2
+    },
+    {
+      "id": "836099",
+      "name": "Skelabra",
+      "set": "Weiße Flammen Version 2",
+      "code": "WHT 103",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/White-Flare/Chandelure-V2-WHT103",
+      "page": 8,
+      "order": 3
+    },
+    {
+      "id": "780963",
+      "name": "Zwirrlicht",
+      "set": "Nebel der Sagen Version 2",
+      "code": "SFA 068",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shrouded-Fable/Duskull-V2-SFA068",
+      "page": 8,
+      "order": 4
+    },
+    {
+      "id": "780964",
+      "name": "Zwirrklop",
+      "set": "Nebel der Sagen Version 2",
+      "code": "SFA 069",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shrouded-Fable/Dusclops-V2-SFA069",
+      "page": 8,
+      "order": 5
+    },
+    {
+      "id": "780965",
+      "name": "Zwirrfinst",
+      "set": "Nebel der Sagen Version 2",
+      "code": "SFA 070",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shrouded-Fable/Dusknoir-V2-SFA070",
+      "page": 8,
+      "order": 6
+    },
+    {
+      "id": "512630",
+      "name": "Papella",
+      "set": "Farbenschock Version 2",
+      "code": "VIV 184",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Vivid-Voltage/Opal-V2-VIV184",
+      "page": 9,
+      "order": 0
+    },
+    {
+      "id": "674243",
+      "name": "Papella",
+      "set": "Verlorener Ursprung",
+      "code": "LOR TG28",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Lost-Origin/Opal-LORTG28",
+      "page": 9,
+      "order": 1
+    },
+    {
+      "id": "499970",
+      "name": "Pokusan VMAX",
+      "set": "Weg des Champs",
+      "code": "CPA 23",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Champions-Path/Alcremie-VMAX-CPA23",
+      "page": 9,
+      "order": 2
+    },
+    {
+      "id": "682225",
+      "name": "Flunkifer V",
+      "set": "Silberne Sturmwinde Version 2",
+      "code": "SIT 178",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Silver-Tempest/Mawile-V-V2-SIT178",
+      "page": 9,
+      "order": 3
+    },
+    {
+      "id": "539673",
+      "name": "Hokumil",
+      "set": "Glänzendes Schicksal",
+      "code": "SHF SV57",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Milcery",
+      "page": 9,
+      "order": 4
+    },
+    {
+      "id": "539678",
+      "name": "Pokusan",
+      "set": "Glänzendes Schicksal",
+      "code": "SHF SV58",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Alcremie",
+      "page": 9,
+      "order": 5
+    },
+    {
+      "id": "539343",
+      "name": "Pokusan V",
+      "set": "Glänzendes Schicksal",
+      "code": "SHF 64",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Alcremie-V",
+      "page": 9,
+      "order": 6
+    },
+    {
+      "id": "836148",
+      "name": "Monozyto",
+      "set": "Schwarze Blitze Version 2",
+      "code": "BLK 118",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Black-Bolt/Solosis-V2-BLK118",
+      "page": 10,
+      "order": 0
+    },
+    {
+      "id": "437089",
+      "name": "Betys",
+      "set": "Schwert & Schild Version 2",
+      "code": "SSH 199",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Sword-Shield/Bede-V2-SSH199",
+      "page": 10,
+      "order": 1
+    },
+    {
+      "id": "760801",
+      "name": "Zytomega",
+      "set": "Gewalten der Zeit Version 2",
+      "code": "TEF 171",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Temporal-Forces/Reuniclus-V2-TEF171",
+      "page": 10,
+      "order": 2
+    },
+    {
+      "id": "682281",
+      "name": "Flunkifer V",
+      "set": "Silberne Sturmwinde Version 3",
+      "code": "SIT TG17",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Silver-Tempest/Mawile-V-V3-SITTG17",
+      "page": 10,
+      "order": 3
+    },
+    {
+      "id": "539658",
+      "name": "Brimova",
+      "set": "Glänzendes Schicksal",
+      "code": "SHF SV54",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Hatenna",
+      "page": 10,
+      "order": 4
+    },
+    {
+      "id": "539663",
+      "name": "Brimano",
+      "set": "Glänzendes Schicksal",
+      "code": "SHF SV55",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Hattrem",
+      "page": 10,
+      "order": 5
+    },
+    {
+      "id": "539668",
+      "name": "Silembrim",
+      "set": "Glänzendes Schicksal",
+      "code": "SHF SV56",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Hatterene-SHFSV56",
+      "page": 10,
+      "order": 6
+    },
+    {
+      "id": "574260",
+      "name": "Roy",
+      "set": "Drachenwandel Version 2",
+      "code": "EVS 202",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Evolving-Skies/Raihan-V2",
+      "page": 11,
+      "order": 0
+    },
+    {
+      "id": "857676",
+      "name": "Libelldra",
+      "set": "Fatale Flammen Version 2",
+      "code": "PFL 101",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Phantasmal-Flames/Flygon-V2-PFL101",
+      "page": 11,
+      "order": 1
+    },
+    {
+      "id": "574256",
+      "name": "Duraludon V",
+      "set": "Drachenwandel Version 3",
+      "code": "EVS 198",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Evolving-Skies/Duraludon-V-V3",
+      "page": 11,
+      "order": 2
+    },
+    {
+      "id": "682285",
+      "name": "Duraludon VMAX",
+      "set": "Silberne Sturmwinde Version 1",
+      "code": "SIT TG21",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Silver-Tempest/Duraludon-VMAX-V1-SITTG21",
+      "page": 11,
+      "order": 3
+    },
+    {
+      "id": "691945",
+      "name": "Roy",
+      "set": "Zenit der Könige Version 2",
+      "code": "CRZ GG65",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Crown-Zenith/Raihan-V2-CRZGG65",
+      "page": 11,
+      "order": 4
+    },
+    {
+      "id": "682291",
+      "name": "Roy",
+      "set": "Silberne Sturmwinde",
+      "code": "SIT TG27",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Silver-Tempest/Raihan-SITTG27",
+      "page": 11,
+      "order": 5
+    },
+    {
+      "id": "582988",
+      "name": "Sanaconda V",
+      "set": "Fusionsangriff",
+      "code": "FST 252",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Fusion-Strike/Sandaconda-V",
+      "page": 11,
+      "order": 6
+    },
+    {
+      "id": "691944",
+      "name": "Mel",
+      "set": "Zenit der Könige",
+      "code": "CRZ GG64",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Crown-Zenith/Melony-CRZGG64",
+      "page": 12,
+      "order": 0
+    },
+    {
+      "id": "567303",
+      "name": "Mel",
+      "set": "Schaurige Herrschaft Version 2",
+      "code": "CRE 195",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Chilling-Reign/Melony-V2",
+      "page": 12,
+      "order": 1
+    },
+    {
+      "id": "539938",
+      "name": "Lapras V",
+      "set": "Glänzendes Schicksal",
+      "code": "SHF SV110",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Lapras-V",
+      "page": 12,
+      "order": 2
+    },
+    {
+      "id": "658881",
+      "name": "Mottineva",
+      "set": "Astralglanz",
+      "code": "ASR TG04",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Astral-Radiance/Frosmoth-ASRTG04",
+      "page": 12,
+      "order": 3
+    },
+    {
+      "id": "658903",
+      "name": "Mel",
+      "set": "Astralglanz",
+      "code": "ASR TG26",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Astral-Radiance/Melony-ASRTG26",
+      "page": 12,
+      "order": 4
+    },
+    {
+      "id": "691884",
+      "name": "Lapras",
+      "set": "Zenit der Könige",
+      "code": "CRZ GG05",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Crown-Zenith/Lapras-CRZGG05",
+      "page": 12,
+      "order": 5
+    },
+    {
+      "id": "574259",
+      "name": "Mac",
+      "set": "Drachenwandel Version 2",
+      "code": "EVS 201",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Evolving-Skies/Gordie-V2",
+      "page": 13,
+      "order": 0
+    },
+    {
+      "id": "682288",
+      "name": "Mac",
+      "set": "Silberne Sturmwinde",
+      "code": "SIT TG24",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Silver-Tempest/Gordie-SITTG24",
+      "page": 13,
+      "order": 1
+    },
+    {
+      "id": "539733",
+      "name": "Montecarbo",
+      "set": "Glänzendes Schicksal",
+      "code": "SHF SV69",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Coalossal-SHFSV69",
+      "page": 13,
+      "order": 2
+    },
+    {
+      "id": "715697",
+      "name": "Despotar",
+      "set": "Entwicklungen in Paldea Version 2",
+      "code": "PAL 222",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Paldea-Evolved/Tyranitar-V2-PAL222",
+      "page": 13,
+      "order": 3
+    },
+    {
+      "id": "483879",
+      "name": "Montecarbo",
+      "set": "Flammende Finsternis",
+      "code": "DAA 198",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Darkness-Ablaze/Coalossal-DAA198",
+      "page": 13,
+      "order": 4
+    },
+    {
+      "id": "512575",
+      "name": "Montecarbo V",
+      "set": "Farbenschock Version 2",
+      "code": "VIV 173",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Vivid-Voltage/Coalossal-V-V2-VIV173",
+      "page": 13,
+      "order": 5
+    },
+    {
+      "id": "539763",
+      "name": "Humanolith",
+      "set": "Glänzendes Schicksal",
+      "code": "SHF SV75",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Stonjourner",
+      "page": 13,
+      "order": 6
+    },
+    {
+      "id": "483824",
+      "name": "Nezz",
+      "set": "Flammende Finsternis Version 2",
+      "code": "DAA 187",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Darkness-Ablaze/Piers-V2-DAA187",
+      "page": 14,
+      "order": 0
+    },
+    {
+      "id": "539368",
+      "name": "Nezz",
+      "set": "Glänzendes Schicksal",
+      "code": "SHF 69",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Piers",
+      "page": 14,
+      "order": 1
+    },
+    {
+      "id": "658887",
+      "name": "Galar-Barrikadax",
+      "set": "Astralglanz",
+      "code": "ASR TG10",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Astral-Radiance/Galarian-Obstagoon-ASRTG10",
+      "page": 14,
+      "order": 2
+    },
+    {
+      "id": "691888",
+      "name": "Riffex",
+      "set": "Zenit der Könige",
+      "code": "CRZ GG09",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Crown-Zenith/Toxtricity-CRZGG09",
+      "page": 14,
+      "order": 3
+    },
+    {
+      "id": "539778",
+      "name": "Galar-Zigzachs",
+      "set": "Glänzendes Schicksal",
+      "code": "SHF SV78",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Galarian-Zigzagoon-SHFSV78",
+      "page": 14,
+      "order": 4
+    },
+    {
+      "id": "539783",
+      "name": "Galar-Geradaks",
+      "set": "Glänzendes Schicksal",
+      "code": "SHF SV79",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Galarian-Linoone",
+      "page": 14,
+      "order": 5
+    },
+    {
+      "id": "539788",
+      "name": "Galar-Barrikadax",
+      "set": "Glänzendes Schicksal",
+      "code": "SHF SV80",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Galarian-Obstagoon-SHFSV80",
+      "page": 14,
+      "order": 6
+    },
+    {
+      "id": "437094",
+      "name": "Mary",
+      "set": "Schwert & Schild Version 2",
+      "code": "SSH 200",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Sword-Shield/Marnie-V2-SSH200",
+      "page": 15,
+      "order": 0
+    },
+    {
+      "id": "608717",
+      "name": "Marys Stolz",
+      "set": "Strahlende Sterne Version 2",
+      "code": "BRS 171",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Brilliant-Stars/Marnies-Pride-V2-BRS171",
+      "page": 15,
+      "order": 1
+    },
+    {
+      "id": "566765",
+      "name": "Mary",
+      "set": "SWSH Black Star Promos Version 2",
+      "code": "SWSH 121",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/SWSH-Black-Star-Promos/Marnie-V2",
+      "page": 15,
+      "order": 2
+    },
+    {
+      "id": "813958",
+      "name": "Marys Morpeko",
+      "set": "SV Black Star Promos",
+      "code": "SVP 206",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/SV-Black-Star-Promos/Marnies-Morpeko-SVP206",
+      "page": 15,
+      "order": 3
+    },
+    {
+      "id": "740749",
+      "name": "Morpeko",
+      "set": "Paradoxrift Version 2",
+      "code": "PAR 206",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Paradox-Rift/Morpeko-V2-PAR206",
+      "page": 15,
+      "order": 4
+    },
+    {
+      "id": "869898",
+      "name": "Marys Olangaar ex",
+      "set": "Erhabene Helden",
+      "code": "ASC 287",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Ascended-Heroes/Marnies-Grimmsnarl-ex-ASC287",
+      "page": 15,
+      "order": 5
+    },
+    {
+      "id": "457373",
+      "name": "Sania",
+      "set": "Clash der Rebellen Version 2",
+      "code": "RCL 192",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Rebel-Clash/Sonia-V2-RCL192",
+      "page": 16,
+      "order": 0
+    },
+    {
+      "id": "433949",
+      "name": "Forschung des Professors - Professor Magnolica",
+      "set": "Schwert & Schild Version 2",
+      "code": "SSH 201",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Sword-Shield/Professors-Research-Professor-Magnolia-V2-SSH201",
+      "page": 16,
+      "order": 1
+    },
+    {
+      "id": "857674",
+      "name": "Voldi",
+      "set": "Fatale Flammen Version 2",
+      "code": "PFL 099",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Phantasmal-Flames/Yamper-V2-PFL099",
+      "page": 16,
+      "order": 2
+    },
+    {
+      "id": "539583",
+      "name": "Voldi",
+      "set": "Glänzendes Schicksal",
+      "code": "SHF SV39",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Yamper",
+      "page": 16,
+      "order": 3
+    },
+    {
+      "id": "608745",
+      "name": "Bellektro V",
+      "set": "Strahlende Sterne",
+      "code": "BRS TG13",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Brilliant-Stars/Boltund-V-BRSTG13",
+      "page": 16,
+      "order": 4
+    },
+    {
+      "id": "539588",
+      "name": "Bellektro",
+      "set": "Glänzendes Schicksal",
+      "code": "SHF SV40",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Boltund",
+      "page": 16,
+      "order": 5
+    },
+    {
+      "id": "483834",
+      "name": "Rose",
+      "set": "Flammende Finsternis Version 2",
+      "code": "DAA 189",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Darkness-Ablaze/Rose-V2-DAA189",
+      "page": 17,
+      "order": 0
+    },
+    {
+      "id": "674239",
+      "name": "Endynalos VMAX",
+      "set": "Verlorener Ursprung",
+      "code": "LOR TG22",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Lost-Origin/Eternatus-VMAX-LORTG22",
+      "page": 17,
+      "order": 1
+    },
+    {
+      "id": "674238",
+      "name": "Endynalos V",
+      "set": "Verlorener Ursprung",
+      "code": "LOR TG21",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Lost-Origin/Eternatus-V-LORTG21",
+      "page": 17,
+      "order": 2
+    },
+    {
+      "id": "456583",
+      "name": "Olivia",
+      "set": "Clash der Rebellen Version 2",
+      "code": "RCL 191",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Rebel-Clash/Oleana-V2-RCL191",
+      "page": 17,
+      "order": 3
+    },
+    {
+      "id": "836166",
+      "name": "Deponitox",
+      "set": "Weiße Flammen Version 2",
+      "code": "WHT 141",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/White-Flare/Garbodor-V2-WHT141",
+      "page": 17,
+      "order": 4
+    },
+    {
+      "id": "769348",
+      "name": "Frosdedje",
+      "set": "Maskerade im Zwielicht Version 2",
+      "code": "TWM 174",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Twilight-Masquerade/Froslass-V2-TWM174",
+      "page": 17,
+      "order": 5
+    },
+    {
+      "id": "456523",
+      "name": "Patinaraja VMAX",
+      "set": "Clash der Rebellen Version 1",
+      "code": "RCL 137",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Rebel-Clash/Copperajah-VMAX-V1-RCL137",
+      "page": 17,
+      "order": 6
+    },
+    {
+      "id": "608760",
+      "name": "Fokussierter-Stil-Mastrich",
+      "set": "Strahlende Sterne",
+      "code": "BRS TG28",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Brilliant-Stars/Single-Strike-Style-Mustard-BRSTG28",
+      "page": 18,
+      "order": 0
+    },
+    {
+      "id": "608759",
+      "name": "Fließender-Stil-Mastrich",
+      "set": "Strahlende Sterne",
+      "code": "BRS TG27",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Brilliant-Stars/Rapid-Strike-Style-Mustard-BRSTG27",
+      "page": 18,
+      "order": 1
+    },
+    {
+      "id": "608750",
+      "name": "Fokussierter-Angriff-Wulaosu V",
+      "set": "Strahlende Sterne",
+      "code": "BRS TG18",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Brilliant-Stars/Single-Strike-Urshifu-V-BRSTG18",
+      "page": 18,
+      "order": 2
+    },
+    {
+      "id": "608752",
+      "name": "Fließender-Angriff-Wulaosu V",
+      "set": "Strahlende Sterne",
+      "code": "BRS TG20",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Brilliant-Stars/Rapid-Strike-Urshifu-V-BRSTG20",
+      "page": 18,
+      "order": 3
+    },
+    {
+      "id": "608751",
+      "name": "Fokussierter-Angriff-Wulaosu VMAX",
+      "set": "Strahlende Sterne Version 1",
+      "code": "BRS TG19",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Brilliant-Stars/Single-Strike-Urshifu-VMAX-V1-BRSTG19",
+      "page": 18,
+      "order": 4
+    },
+    {
+      "id": "567201",
+      "name": "Dakuma",
+      "set": "Schaurige Herrschaft",
+      "code": "CRE 093",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Chilling-Reign/Kubfu-CRE093",
+      "page": 18,
+      "order": 5
+    },
+    {
+      "id": "608753",
+      "name": "Fließender-Angriff-Wulaosu VMAX",
+      "set": "Strahlende Sterne Version 1",
+      "code": "BRS TG21",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Brilliant-Stars/Rapid-Strike-Urshifu-VMAX-V1-BRSTG21",
+      "page": 18,
+      "order": 6
+    },
+    {
+      "id": "567302",
+      "name": "Sophora",
+      "set": "Schaurige Herrschaft Version 2",
+      "code": "CRE 194",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Chilling-Reign/Klara-V2",
+      "page": 19,
+      "order": 0
+    },
+    {
+      "id": "703140",
+      "name": "Sophora",
+      "set": "SWSH Black Star Promos",
+      "code": "SWSH 302",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/SWSH-Black-Star-Promos/Klara-SWSH302",
+      "page": 19,
+      "order": 1
+    },
+    {
+      "id": "567295",
+      "name": "Saverio",
+      "set": "Schaurige Herrschaft Version 2",
+      "code": "CRE 187",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Chilling-Reign/Avery-V2",
+      "page": 19,
+      "order": 2
+    },
+    {
+      "id": "483374",
+      "name": "Galarian Slowbro V",
+      "set": "Flammende Finsternis",
+      "code": "DAA 99",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Darkness-Ablaze/Galarian-Slowbro-V-DAA99",
+      "page": 19,
+      "order": 3
+    },
+    {
+      "id": "567206",
+      "name": "Galarian Slowking",
+      "set": "Schaurige Herrschaft Version 1",
+      "code": "CRE 098",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Chilling-Reign/Galarian-Slowking-V1-CRE098",
+      "page": 19,
+      "order": 4
+    },
+    {
+      "id": "682106",
+      "name": "Strahlendes Simsala",
+      "set": "Silberne Sturmwinde",
+      "code": "SIT 059",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Silver-Tempest/Radiant-Alakazam-SIT059",
+      "page": 19,
+      "order": 5
+    },
+    {
+      "id": "567305",
+      "name": "Peony",
+      "set": "Schaurige Herrschaft Version 2",
+      "code": "CRE 197",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Chilling-Reign/Peony-V2",
+      "page": 20,
+      "order": 0
+    },
+    {
+      "id": "674190",
+      "name": "Galar-Mauzinger V",
+      "set": "Verlorener Ursprung Version 3",
+      "code": "LOR 184",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Lost-Origin/Galarian-Perrserker-V-V3-LOR184",
+      "page": 20,
+      "order": 1
+    },
+    {
+      "id": "608642",
+      "name": "Stolloss V",
+      "set": "Strahlende Sterne",
+      "code": "BRS 096",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Brilliant-Stars/Aggron-V-BRS096",
+      "page": 20,
+      "order": 2
+    },
+    {
+      "id": "879262",
+      "name": "Balgoras",
+      "set": "MEP Black Star Promos Version 1",
+      "code": "MEP 070",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/MEP-Black-Star-Promos/Tyrunt-V1-MEP070",
+      "page": 20,
+      "order": 3
+    },
+    {
+      "id": "567304",
+      "name": "Mila",
+      "set": "Schaurige Herrschaft Version 2",
+      "code": "CRE 196",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Chilling-Reign/Peonia-V2",
+      "page": 20,
+      "order": 4
+    },
+    {
+      "id": "682287",
+      "name": "Freunde aus Galar",
+      "set": "Silberne Sturmwinde",
+      "code": "SIT TG23",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Silver-Tempest/Friends-in-Galar-SITTG23",
+      "page": 21,
+      "order": 0
+    },
+    {
+      "id": "608686",
+      "name": "Freunde aus Galar",
+      "set": "Strahlende Sterne",
+      "code": "BRS 140",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Brilliant-Stars/Friends-in-Galar-BRS140",
+      "page": 21,
+      "order": 1
+    },
+    {
+      "id": "458248",
+      "name": "Gortrom V",
+      "set": "Clash der Rebellen Version 2",
+      "code": "RCL 175",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Rebel-Clash/Rillaboom-V-V2-RCL175",
+      "page": 21,
+      "order": 2
+    },
+    {
+      "id": "458263",
+      "name": "Liberlo V",
+      "set": "Clash der Rebellen Version 2",
+      "code": "RCL 178",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Rebel-Clash/Cinderace-V-V2-RCL178",
+      "page": 21,
+      "order": 3
+    },
+    {
+      "id": "458273",
+      "name": "Intelleon V",
+      "set": "Clash der Rebellen Version 2",
+      "code": "RCL 180",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Rebel-Clash/Inteleon-V-V2-RCL180",
+      "page": 21,
+      "order": 4
+    },
+    {
+      "id": "751680",
+      "name": "Riffex",
+      "set": "Paldeas Schicksale",
+      "code": "PAF 141",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Paldean-Fates/Toxtricity-PAF141",
+      "page": 22,
+      "order": 1
+    },
+    {
+      "id": "457768",
+      "name": "Toxel",
+      "set": "Clash der Rebellen",
+      "code": "RCL 68",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Rebel-Clash/Toxel-RCL68",
+      "page": 22,
+      "order": 2
+    },
+    {
+      "id": "907742",
+      "name": "Riffex",
+      "set": "30 Jahre Version 2",
+      "code": "30C 134",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/30th-Celebration/Toxtricity-V2-30C134",
+      "page": 22,
+      "order": 3
+    },
+    {
+      "id": "751679",
+      "name": "Toxel",
+      "set": "Paldeas Schicksale",
+      "code": "PAF 140",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Paldean-Fates/Toxel-PAF140",
+      "page": 22,
+      "order": 4
+    },
+    {
+      "id": "539593",
+      "name": "Toxel",
+      "set": "Glänzendes Schicksal",
+      "code": "SHF SV41",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Toxel",
+      "page": 22,
+      "order": 5
+    },
+    {
+      "id": "857678",
+      "name": "Riffex",
+      "set": "Fatale Flammen Version 2",
+      "code": "PFL 103",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Phantasmal-Flames/Toxtricity-V2-PFL103",
+      "page": 22,
+      "order": 6
+    },
+    {
+      "id": "539553",
+      "name": "Snomnom",
+      "set": "Glänzendes Schicksal Version 2",
+      "code": "SHF SV33",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Snom-V2",
+      "page": 23,
+      "order": 0
+    },
+    {
+      "id": "539558",
+      "name": "Mottineva",
+      "set": "Glänzendes Schicksal Version 2",
+      "code": "SHF SV34",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Frosmoth-V2-SHFSV34",
+      "page": 23,
+      "order": 1
+    },
+    {
+      "id": "539168",
+      "name": "Snomnom",
+      "set": "Glänzendes Schicksal",
+      "code": "SHF 29",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Snom",
+      "page": 23,
+      "order": 2
+    },
+    {
+      "id": "539563",
+      "name": "Kubuin",
+      "set": "Glänzendes Schicksal",
+      "code": "SHF SV35",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Eiscue-SHFSV35",
+      "page": 23,
+      "order": 3
+    },
+    {
+      "id": "715680",
+      "name": "Kubuin",
+      "set": "Entwicklungen in Paldea Version 2",
+      "code": "PAL 205",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Paldea-Evolved/Eiscue-V2-PAL205",
+      "page": 23,
+      "order": 4
+    },
+    {
+      "id": "574071",
+      "name": "Kubuin",
+      "set": "Drachenwandel",
+      "code": "EVS 047",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Evolving-Skies/Eiscue-EVS047",
+      "page": 23,
+      "order": 5
+    },
+    {
+      "id": "539448",
+      "name": "Knapfel",
+      "set": "Glänzendes Schicksal",
+      "code": "SHF SV12",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Applin",
+      "page": 24,
+      "order": 0
+    },
+    {
+      "id": "769359",
+      "name": "Knapfel",
+      "set": "Maskerade im Zwielicht Version 2",
+      "code": "TWM 185",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Twilight-Masquerade/Applin-V2-TWM185",
+      "page": 24,
+      "order": 1
+    },
+    {
+      "id": "539458",
+      "name": "Schlapfel",
+      "set": "Glänzendes Schicksal",
+      "code": "SHF SV14",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Appletun-SHFSV14",
+      "page": 24,
+      "order": 2
+    },
+    {
+      "id": "794513",
+      "name": "Schlapfel",
+      "set": "Stürmische Funken Version 1",
+      "code": "SSP 140",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Surging-Sparks/Appletun-V1-SSP140",
+      "page": 24,
+      "order": 3
+    },
+    {
+      "id": "539453",
+      "name": "Drapfel",
+      "set": "Glänzendes Schicksal",
+      "code": "SHF SV13",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Flapple-SHFSV13",
+      "page": 24,
+      "order": 4
+    },
+    {
+      "id": "574040",
+      "name": "Cottomi",
+      "set": "Drachenwandel Version 1",
+      "code": "EVS 016",
+      "list": "Gen 8-2",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Evolving-Skies/Eldegoss-V1-EVS016",
+      "page": 25,
+      "order": 0
+    },
+    {
+      "id": "499880",
+      "name": "Cottomi V",
+      "set": "Weg des Champs",
+      "code": "CPA 5",
+      "list": "Gen 8-2",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Champions-Path/Eldegoss-V-CPA5",
+      "page": 25,
+      "order": 1
+    },
+    {
+      "id": "540641",
+      "name": "Cottomi V",
+      "set": "SWSH Black Star Promos Version 1",
+      "code": "SWSH 084",
+      "list": "Gen 8-2",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/SWSH-Black-Star-Promos/Eldegoss-V-V1-SWSH084",
+      "page": 25,
+      "order": 2
+    },
+    {
+      "id": "539908",
+      "name": "Zwollock",
+      "set": "Glänzendes Schicksal",
+      "code": "SHF SV104",
+      "list": "Gen 8-2",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Dubwool",
+      "page": 25,
+      "order": 4
+    },
+    {
+      "id": "539903",
+      "name": "Wolly",
+      "set": "Glänzendes Schicksal",
+      "code": "SHF SV103",
+      "list": "Gen 8-2",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Wooloo",
+      "page": 25,
+      "order": 5
+    },
+    {
+      "id": "691840",
+      "name": "Wolly",
+      "set": "Zenit der Könige",
+      "code": "CRZ 121",
+      "list": "Gen 8-2",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Crown-Zenith/Wooloo-CRZ121",
+      "page": 25,
+      "order": 6
+    },
+    {
+      "id": "500085",
+      "name": "Kleptifux",
+      "set": "Weg des Champs",
+      "code": "CPA 46",
+      "list": "Gen 8-2",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Champions-Path/Nickit-CPA46",
+      "page": 26,
+      "order": 0
+    },
+    {
+      "id": "539793",
+      "name": "Kleptifux",
+      "set": "Glänzendes Schicksal Version 2",
+      "code": "SHF SV81",
+      "list": "Gen 8-2",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Nickit-V2-SHFSV81",
+      "page": 26,
+      "order": 1
+    },
+    {
+      "id": "539798",
+      "name": "Gaunux",
+      "set": "Glänzendes Schicksal Version 2",
+      "code": "SHF SV82",
+      "list": "Gen 8-2",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Thievul-V2",
+      "page": 26,
+      "order": 2
+    },
+    {
+      "id": "539893",
+      "name": "Meikro",
+      "set": "Glänzendes Schicksal Version 2",
+      "code": "SHF SV101",
+      "list": "Gen 8-2",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Rookidee-V2",
+      "page": 26,
+      "order": 3
+    },
+    {
+      "id": "539898",
+      "name": "Kranoviz",
+      "set": "Glänzendes Schicksal",
+      "code": "SHF SV102",
+      "list": "Gen 8-2",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Corvisquire",
+      "page": 26,
+      "order": 4
+    },
+    {
+      "id": "682282",
+      "name": "Krarmor V",
+      "set": "Silberne Sturmwinde",
+      "code": "SIT TG18",
+      "list": "Gen 8-2",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Silver-Tempest/Corviknight-V-SITTG18",
+      "page": 26,
+      "order": 5
+    },
+    {
+      "id": "539703",
+      "name": "Galarian Farfetch'd",
+      "set": "Glänzendes Schicksal Version 2",
+      "code": "SHF SV63",
+      "list": "Gen 8-2",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Galarian-Farfetchd-V2",
+      "page": 27,
+      "order": 0
+    },
+    {
+      "id": "539708",
+      "name": "Galar-Lauchzelot",
+      "set": "Glänzendes Schicksal Version 2",
+      "code": "SHF SV64",
+      "list": "Gen 8-2",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Galarian-Sirfetchd-V2",
+      "page": 27,
+      "order": 1
+    },
+    {
+      "id": "539618",
+      "name": "Galar-Ponita",
+      "set": "Glänzendes Schicksal",
+      "code": "SHF SV47",
+      "list": "Gen 8-2",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Galarian-Ponyta",
+      "page": 27,
+      "order": 2
+    },
+    {
+      "id": "539623",
+      "name": "Galar-Gallopa",
+      "set": "Glänzendes Schicksal",
+      "code": "SHF SV48",
+      "list": "Gen 8-2",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Galarian-Rapidash-SHFSV48",
+      "page": 27,
+      "order": 3
+    },
+    {
+      "id": "539828",
+      "name": "Galar-Flunschlik",
+      "set": "Glänzendes Schicksal",
+      "code": "SHF SV88",
+      "list": "Gen 8-2",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Galarian-Stunfisk-SHFSV88",
+      "page": 27,
+      "order": 4
+    },
+    {
+      "id": "539823",
+      "name": "Galar-Mauzinger",
+      "set": "Glänzendes Schicksal",
+      "code": "SHF SV87",
+      "list": "Gen 8-2",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Galarian-Perrserker-SHFSV87",
+      "page": 27,
+      "order": 5
+    },
+    {
+      "id": "805559",
+      "name": "Katapuldra ex",
+      "set": "Prismatische Entwicklungen Version 2",
+      "code": "PRE 165",
+      "list": "Gen 8-2",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Prismatic-Evolutions/Dragapult-ex-V2-PRE165",
+      "page": 28,
+      "order": 0
+    },
+    {
+      "id": "539688",
+      "name": "Grolldra",
+      "set": "Glänzendes Schicksal Version 2",
+      "code": "SHF SV60",
+      "list": "Gen 8-2",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Dreepy-V2",
+      "page": 28,
+      "order": 1
+    },
+    {
+      "id": "869859",
+      "name": "Phandra",
+      "set": "Erhabene Helden Version 2",
+      "code": "ASC 248",
+      "list": "Gen 8-2",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Ascended-Heroes/Drakloak-V2-ASC248",
+      "page": 28,
+      "order": 2
+    },
+    {
+      "id": "539693",
+      "name": "Phandra",
+      "set": "Glänzendes Schicksal Version 2",
+      "code": "SHF SV61",
+      "list": "Gen 8-2",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Drakloak-V2",
+      "page": 28,
+      "order": 3
+    },
+    {
+      "id": "539698",
+      "name": "Katapuldra",
+      "set": "Glänzendes Schicksal Version 2",
+      "code": "SHF SV62",
+      "list": "Gen 8-2",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Dragapult-V2-SHFSV62",
+      "page": 28,
+      "order": 4
+    },
+    {
+      "id": "869858",
+      "name": "Grolldra",
+      "set": "Erhabene Helden Version 2",
+      "code": "ASC 247",
+      "list": "Gen 8-2",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Ascended-Heroes/Dreepy-V2-ASC247",
+      "page": 28,
+      "order": 5
+    },
+    {
+      "id": "511830",
+      "name": "Zacian",
+      "set": "Farbenschock",
+      "code": "VIV 82",
+      "list": "Gen 8-2",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Vivid-Voltage/Zacian-VIV82",
+      "page": 29,
+      "order": 0
+    },
+    {
+      "id": "511930",
+      "name": "Zamazenta",
+      "set": "Farbenschock",
+      "code": "VIV 102",
+      "list": "Gen 8-2",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Vivid-Voltage/Zamazenta-VIV102",
+      "page": 29,
+      "order": 1
+    },
+    {
+      "id": "453298",
+      "name": "Zacian",
+      "set": "Clash der Rebellen",
+      "code": "RCL 139",
+      "list": "Gen 8-2",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Rebel-Clash/Zacian-RCL139",
+      "page": 29,
+      "order": 2
+    },
+    {
+      "id": "453303",
+      "name": "Zamazenta",
+      "set": "Clash der Rebellen",
+      "code": "RCL 140",
+      "list": "Gen 8-2",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Rebel-Clash/Zamazenta-RCL140",
+      "page": 29,
+      "order": 3
+    },
+    {
+      "id": "857675",
+      "name": "Zacian",
+      "set": "Fatale Flammen Version 2",
+      "code": "PFL 100",
+      "list": "Gen 8-2",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Phantasmal-Flames/Zacian-V2-PFL100",
+      "page": 29,
+      "order": 4
+    },
+    {
+      "id": "511615",
+      "name": "Kamalm",
+      "set": "Farbenschock Version 1",
+      "code": "VIV 39",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Vivid-Voltage/Drednaw-V1-VIV39",
+      "page": 30,
+      "order": 999
+    }
+  ]
+}
