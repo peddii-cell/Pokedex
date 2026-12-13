@@ -115,10 +115,6 @@
     {
       "page": 29,
       "name": "Zacian & Zamazenta"
-    },
-    {
-      "page": 30,
-      "name": "Weitere Karten / Zuordnung offen"
     }
   ],
   "cards": [
@@ -401,6 +397,16 @@
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Hidden-Fates/Quagsire-HIFSV10",
       "page": 5,
       "order": 4
+    },
+    {
+      "id": "511615",
+      "name": "Kamalm",
+      "set": "Farbenschock Version 1",
+      "code": "VIV 39",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Vivid-Voltage/Drednaw-V1-VIV39",
+      "page": 5,
+      "order": 5
     },
     {
       "id": "483819",
@@ -1901,16 +1907,6 @@
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Phantasmal-Flames/Zacian-V2-PFL100",
       "page": 29,
       "order": 4
-    },
-    {
-      "id": "511615",
-      "name": "Kamalm",
-      "set": "Farbenschock Version 1",
-      "code": "VIV 39",
-      "list": "Gen 8",
-      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Vivid-Voltage/Drednaw-V1-VIV39",
-      "page": 30,
-      "order": 999
     }
   ]
 }
