@@ -741,19 +741,20 @@
       ]
     },
     {
-      "id": "760734",
-      "name": "Gengar ex",
-      "set": "Gewalten der Zeit Version 1",
-      "code": "TEF 104",
+      "id": "583024",
+      "name": "Gengar VMAX (Alternate Art)",
+      "set": "Fusionsangriff Version 2",
+      "code": "FST 271",
       "list": "Gen 8",
-      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Temporal-Forces/Gengar-ex-V1-TEF104",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Fusion-Strike/Gengar-VMAX-V2",
       "page": 8,
       "order": 2,
-      "trend": 5.43,
+      "trend": 674.02,
       "images": [
-        "https://assets.tcgdex.net/de/sv/sv05/104/low.webp",
-        "https://assets.tcgdex.net/en/sv/sv05/104/low.webp"
-      ]
+        "https://assets.tcgdex.net/de/swsh/swsh8/271/low.webp",
+        "https://images.pokemontcg.io/swsh8/271.png"
+      ],
+      "priceNote": "MichiBinder-Anzeige vom 23.12.2026 (Orientierungswert)"
     },
     {
       "id": "836099",
