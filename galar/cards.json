@@ -1615,21 +1615,6 @@
       ]
     },
     {
-      "id": "836166",
-      "name": "Deponitox",
-      "set": "Weiße Flammen Version 2",
-      "code": "WHT 141",
-      "list": "Gen 8",
-      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/White-Flare/Garbodor-V2-WHT141",
-      "page": 17,
-      "order": 4,
-      "trend": 13.91,
-      "images": [
-        "https://assets.tcgdex.net/de/sv/sv10.5w/141/low.webp",
-        "https://assets.tcgdex.net/en/sv/sv10.5w/141/low.webp"
-      ]
-    },
-    {
       "id": "769348",
       "name": "Frosdedje",
       "set": "Maskerade im Zwielicht Version 2",
@@ -1637,7 +1622,7 @@
       "list": "Gen 8",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Twilight-Masquerade/Froslass-V2-TWM174",
       "page": 17,
-      "order": 5,
+      "order": 4,
       "trend": 6.76,
       "images": [
         "https://assets.tcgdex.net/de/sv/sv06/174/low.webp",
@@ -1645,19 +1630,36 @@
       ]
     },
     {
-      "id": "456523",
-      "name": "Patinaraja VMAX",
-      "set": "Clash der Rebellen Version 1",
-      "code": "RCL 137",
+      "id": "477159",
+      "name": "Patinaraja V",
+      "set": "SWSH Black Star Promos",
+      "code": "SWSH 030",
       "list": "Gen 8",
-      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Rebel-Clash/Copperajah-VMAX-V1-RCL137",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/SWSH-Black-Star-Promos/Copperajah-V-SWSH30",
+      "page": 17,
+      "order": 5,
+      "trend": 1.21,
+      "images": [
+        "https://assets.tcgdex.net/de/swsh/swshp/SWSH030/low.webp",
+        "https://images.pokemontcg.io/swshp/SWSH030.png"
+      ],
+      "priceNote": "Cardmarket-Suchindex, Abruf 27.12.2026 (Cache ca. 3 Monate alt)"
+    },
+    {
+      "id": "574248",
+      "name": "Deponitox V",
+      "set": "Drachenwandel Version 2",
+      "code": "EVS 190",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Evolving-Skies/Garbodor-V-V2-EVS190",
       "page": 17,
       "order": 6,
-      "trend": 2.89,
+      "trend": 3.16,
       "images": [
-        "https://assets.tcgdex.net/de/swsh/swsh2/137/low.webp",
-        "https://assets.tcgdex.net/en/swsh/swsh2/137/low.webp"
-      ]
+        "https://assets.tcgdex.net/de/swsh/swsh7/190/low.webp",
+        "https://images.pokemontcg.io/swsh7/190.png"
+      ],
+      "priceNote": "Cardmarket-Suchindex, Abruf 27.12.2026 (Cache ca. 3 Monate alt)"
     },
     {
       "id": "608760",
