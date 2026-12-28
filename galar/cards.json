@@ -2,127 +2,168 @@
   "groups": [
     {
       "page": 1,
-      "name": "Galar – Auftakt"
+      "name": "Galar – Auftakt",
+      "chapter": 1
     },
     {
       "page": 2,
-      "name": "Delion"
+      "name": "Delion",
+      "chapter": 1
     },
     {
       "page": 3,
-      "name": "Hop"
+      "name": "Hop",
+      "chapter": 1
     },
     {
       "page": 4,
-      "name": "Yarro"
+      "name": "Yarro",
+      "chapter": 1
     },
     {
       "page": 5,
-      "name": "Kate"
+      "name": "Kate",
+      "chapter": 1
     },
     {
       "page": 6,
-      "name": "Kabu"
+      "name": "Kabu",
+      "chapter": 1
     },
     {
       "page": 7,
-      "name": "Saida"
+      "name": "Saida",
+      "chapter": 1
     },
     {
       "page": 8,
-      "name": "Nio"
+      "name": "Nio",
+      "chapter": 1
     },
     {
       "page": 9,
-      "name": "Papella"
+      "name": "Papella",
+      "chapter": 1
     },
     {
       "page": 10,
-      "name": "Betys"
+      "name": "Betys",
+      "chapter": 1
     },
     {
       "page": 11,
-      "name": "Roy"
+      "name": "Roy",
+      "chapter": 1
     },
     {
       "page": 12,
-      "name": "Nezz"
+      "name": "Nezz",
+      "chapter": 1
     },
     {
       "page": 13,
-      "name": "Mary"
+      "name": "Mary",
+      "chapter": 1
     },
     {
       "page": 14,
-      "name": "Mel"
+      "name": "Mel",
+      "chapter": 1
     },
     {
       "page": 15,
-      "name": "Mac"
+      "name": "Mac",
+      "chapter": 1
     },
     {
       "page": 16,
-      "name": "Sania & Magnolica"
+      "name": "Sania & Magnolica",
+      "chapter": 1
     },
     {
       "page": 17,
-      "name": "Rose & Olivia"
+      "name": "Rose & Olivia",
+      "chapter": 1
     },
     {
       "page": 18,
-      "name": "Mastrich & Wulaosu"
+      "name": "Sophora",
+      "chapter": 1
     },
     {
       "page": 19,
-      "name": "Sophora & Saverio"
+      "name": "Saverio",
+      "chapter": 1
     },
     {
       "page": 20,
-      "name": "Peony & Mila"
+      "name": "Mastrich & Wulaosu",
+      "chapter": 1
     },
     {
       "page": 21,
-      "name": "Galar – Abschluss"
+      "name": "Peony & Mila",
+      "chapter": 1
     },
     {
       "page": 22,
-      "name": "Toxel & Riffex"
+      "name": "Mein Team",
+      "chapter": 1
     },
     {
       "page": 23,
-      "name": "Snomnom, Mottineva & Kubuin"
+      "name": "Galar – Abschluss",
+      "chapter": 1
     },
     {
       "page": 24,
-      "name": "Knapfel & Entwicklungen"
+      "name": "Toxel & Riffex",
+      "chapter": 2
     },
     {
       "page": 25,
-      "name": "Cottomi & Wolly"
+      "name": "Snomnom, Mottineva & Kubuin",
+      "chapter": 2
     },
     {
       "page": 26,
-      "name": "Kleptifux & Krarmor"
+      "name": "Knapfel & Entwicklungen",
+      "chapter": 2
     },
     {
       "page": 27,
-      "name": "Galar-Formen"
+      "name": "Cottomi & Wolly",
+      "chapter": 2
     },
     {
       "page": 28,
-      "name": "Katapuldra"
+      "name": "Kleptifux & Krarmor",
+      "chapter": 2
     },
     {
       "page": 29,
-      "name": "Zacian & Zamazenta"
+      "name": "Galar-Formen",
+      "chapter": 2
     },
     {
       "page": 30,
-      "name": "Goldkarten"
+      "name": "Katapuldra",
+      "chapter": 2
     },
     {
       "page": 31,
-      "name": "Rainbow-VMAX"
+      "name": "Zacian & Zamazenta",
+      "chapter": 2
+    },
+    {
+      "page": 32,
+      "name": "Goldkarten",
+      "chapter": 3
+    },
+    {
+      "page": 33,
+      "name": "Rainbow-VMAX",
+      "chapter": 3
     }
   ],
   "cards": [
@@ -464,20 +505,6 @@
       ]
     },
     {
-      "id": "670833",
-      "name": "Kate",
-      "set": "Verlorener Ursprung",
-      "code": "LOR TG27",
-      "list": "Gen 8",
-      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Lost-Origin/Nessa-LORTG27",
-      "page": 5,
-      "order": 0,
-      "trend": 7.09,
-      "images": [
-        "https://images.pokemontcg.io/swsh11tg/TG27.png"
-      ]
-    },
-    {
       "id": "512625",
       "name": "Kate",
       "set": "Farbenschock Version 2",
@@ -485,11 +512,25 @@
       "list": "Gen 8",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Vivid-Voltage/Nessa-V2-VIV183",
       "page": 5,
-      "order": 1,
+      "order": 0,
       "trend": 8.58,
       "images": [
         "https://assets.tcgdex.net/de/swsh/swsh4/183/low.webp",
         "https://assets.tcgdex.net/en/swsh/swsh4/183/low.webp"
+      ]
+    },
+    {
+      "id": "670833",
+      "name": "Kate",
+      "set": "Verlorener Ursprung",
+      "code": "LOR TG27",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Lost-Origin/Nessa-LORTG27",
+      "page": 5,
+      "order": 1,
+      "trend": 7.09,
+      "images": [
+        "https://images.pokemontcg.io/swsh11tg/TG27.png"
       ]
     },
     {
@@ -846,6 +887,21 @@
       ]
     },
     {
+      "id": "682225",
+      "name": "Flunkifer V",
+      "set": "Silberne Sturmwinde Version 2",
+      "code": "SIT 178",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Silver-Tempest/Mawile-V-V2-SIT178",
+      "page": 9,
+      "order": 2,
+      "trend": 2.75,
+      "images": [
+        "https://assets.tcgdex.net/de/swsh/swsh12/178/low.webp",
+        "https://assets.tcgdex.net/en/swsh/swsh12/178/low.webp"
+      ]
+    },
+    {
       "id": "539343",
       "name": "Pokusan V",
       "set": "Glänzendes Schicksal",
@@ -853,7 +909,7 @@
       "list": "Gen 8",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Alcremie-V",
       "page": 9,
-      "order": 2,
+      "order": 3,
       "trend": 3.48,
       "images": [
         "https://assets.tcgdex.net/de/swsh/swsh4.5/64/low.webp",
@@ -868,7 +924,7 @@
       "list": "Gen 8",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Milcery",
       "page": 9,
-      "order": 3,
+      "order": 4,
       "trend": 3.75,
       "images": [
         "https://images.pokemontcg.io/swsh45sv/SV057.png"
@@ -882,67 +938,10 @@
       "list": "Gen 8",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Alcremie",
       "page": 9,
-      "order": 4,
+      "order": 5,
       "trend": 3.97,
       "images": [
         "https://images.pokemontcg.io/swsh45sv/SV058.png"
-      ]
-    },
-    {
-      "id": "682225",
-      "name": "Flunkifer V",
-      "set": "Silberne Sturmwinde Version 2",
-      "code": "SIT 178",
-      "list": "Gen 8",
-      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Silver-Tempest/Mawile-V-V2-SIT178",
-      "page": 9,
-      "order": 5,
-      "trend": 2.75,
-      "images": [
-        "https://assets.tcgdex.net/de/swsh/swsh12/178/low.webp",
-        "https://assets.tcgdex.net/en/swsh/swsh12/178/low.webp"
-      ]
-    },
-    {
-      "id": "539658",
-      "name": "Brimova",
-      "set": "Glänzendes Schicksal",
-      "code": "SHF SV54",
-      "list": "Gen 8",
-      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Hatenna",
-      "page": 10,
-      "order": 0,
-      "trend": 3.22,
-      "images": [
-        "https://images.pokemontcg.io/swsh45sv/SV054.png"
-      ]
-    },
-    {
-      "id": "539663",
-      "name": "Brimano",
-      "set": "Glänzendes Schicksal",
-      "code": "SHF SV55",
-      "list": "Gen 8",
-      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Hattrem",
-      "page": 10,
-      "order": 1,
-      "trend": 3.2,
-      "images": [
-        "https://images.pokemontcg.io/swsh45sv/SV055.png"
-      ]
-    },
-    {
-      "id": "539668",
-      "name": "Silembrim",
-      "set": "Glänzendes Schicksal",
-      "code": "SHF SV56",
-      "list": "Gen 8",
-      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Hatterene-SHFSV56",
-      "page": 10,
-      "order": 2,
-      "trend": 3.32,
-      "images": [
-        "https://images.pokemontcg.io/swsh45sv/SV056.png"
       ]
     },
     {
@@ -953,7 +952,7 @@
       "list": "Gen 8",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Sword-Shield/Bede-V2-SSH199",
       "page": 10,
-      "order": 3,
+      "order": 0,
       "trend": 4.72,
       "images": [
         "https://assets.tcgdex.net/de/swsh/swsh1/199/low.webp",
@@ -968,7 +967,7 @@
       "list": "Gen 8",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Black-Bolt/Solosis-V2-BLK118",
       "page": 10,
-      "order": 4,
+      "order": 1,
       "trend": 20.17,
       "images": [
         "https://assets.tcgdex.net/de/sv/sv10.5b/118/low.webp",
@@ -983,7 +982,7 @@
       "list": "Gen 8",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Silver-Tempest/Mawile-V-V3-SITTG17",
       "page": 10,
-      "order": 5,
+      "order": 2,
       "trend": 13.39,
       "images": [
         "https://images.pokemontcg.io/swsh12tg/TG17.png"
@@ -997,11 +996,53 @@
       "list": "Gen 8",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Temporal-Forces/Reuniclus-V2-TEF171",
       "page": 10,
-      "order": 6,
+      "order": 3,
       "trend": 8.27,
       "images": [
         "https://assets.tcgdex.net/de/sv/sv05/171/low.webp",
         "https://assets.tcgdex.net/en/sv/sv05/171/low.webp"
+      ]
+    },
+    {
+      "id": "539658",
+      "name": "Brimova",
+      "set": "Glänzendes Schicksal",
+      "code": "SHF SV54",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Hatenna",
+      "page": 10,
+      "order": 4,
+      "trend": 3.22,
+      "images": [
+        "https://images.pokemontcg.io/swsh45sv/SV054.png"
+      ]
+    },
+    {
+      "id": "539663",
+      "name": "Brimano",
+      "set": "Glänzendes Schicksal",
+      "code": "SHF SV55",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Hattrem",
+      "page": 10,
+      "order": 5,
+      "trend": 3.2,
+      "images": [
+        "https://images.pokemontcg.io/swsh45sv/SV055.png"
+      ]
+    },
+    {
+      "id": "539668",
+      "name": "Silembrim",
+      "set": "Glänzendes Schicksal",
+      "code": "SHF SV56",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Hatterene-SHFSV56",
+      "page": 10,
+      "order": 6,
+      "trend": 3.32,
+      "images": [
+        "https://images.pokemontcg.io/swsh45sv/SV056.png"
       ]
     },
     {
@@ -1662,97 +1703,13 @@
       "priceNote": "Cardmarket-Suchindex, Abruf 27.12.2026 (Cache ca. 3 Monate alt)"
     },
     {
-      "id": "608760",
-      "name": "Fokussierter-Stil-Mastrich",
-      "set": "Strahlende Sterne",
-      "code": "BRS TG28",
-      "list": "Gen 8",
-      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Brilliant-Stars/Single-Strike-Style-Mustard-BRSTG28",
-      "page": 18,
-      "order": 0,
-      "trend": 1.62,
-      "images": [
-        "https://images.pokemontcg.io/swsh9tg/TG28.png"
-      ]
-    },
-    {
-      "id": "608759",
-      "name": "Fließender-Stil-Mastrich",
-      "set": "Strahlende Sterne",
-      "code": "BRS TG27",
-      "list": "Gen 8",
-      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Brilliant-Stars/Rapid-Strike-Style-Mustard-BRSTG27",
-      "page": 18,
-      "order": 1,
-      "trend": 1.34,
-      "images": [
-        "https://images.pokemontcg.io/swsh9tg/TG27.png"
-      ]
-    },
-    {
-      "id": "608750",
-      "name": "Fokussierter-Angriff-Wulaosu V",
-      "set": "Strahlende Sterne",
-      "code": "BRS TG18",
-      "list": "Gen 8",
-      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Brilliant-Stars/Single-Strike-Urshifu-V-BRSTG18",
-      "page": 18,
-      "order": 2,
-      "trend": 4.88,
-      "images": [
-        "https://images.pokemontcg.io/swsh9tg/TG18.png"
-      ]
-    },
-    {
-      "id": "608752",
-      "name": "Fließender-Angriff-Wulaosu V",
-      "set": "Strahlende Sterne",
-      "code": "BRS TG20",
-      "list": "Gen 8",
-      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Brilliant-Stars/Rapid-Strike-Urshifu-V-BRSTG20",
-      "page": 18,
-      "order": 3,
-      "trend": 5.05,
-      "images": [
-        "https://images.pokemontcg.io/swsh9tg/TG20.png"
-      ]
-    },
-    {
-      "id": "608751",
-      "name": "Fokussierter-Angriff-Wulaosu VMAX",
-      "set": "Strahlende Sterne Version 1",
-      "code": "BRS TG19",
-      "list": "Gen 8",
-      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Brilliant-Stars/Single-Strike-Urshifu-VMAX-V1-BRSTG19",
-      "page": 18,
-      "order": 4,
-      "trend": 6.99,
-      "images": [
-        "https://images.pokemontcg.io/swsh9tg/TG19.png"
-      ]
-    },
-    {
-      "id": "608753",
-      "name": "Fließender-Angriff-Wulaosu VMAX",
-      "set": "Strahlende Sterne Version 1",
-      "code": "BRS TG21",
-      "list": "Gen 8",
-      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Brilliant-Stars/Rapid-Strike-Urshifu-VMAX-V1-BRSTG21",
-      "page": 18,
-      "order": 5,
-      "trend": 9.44,
-      "images": [
-        "https://images.pokemontcg.io/swsh9tg/TG21.png"
-      ]
-    },
-    {
       "id": "567302",
       "name": "Sophora",
       "set": "Schaurige Herrschaft Version 2",
       "code": "CRE 194",
       "list": "Gen 8",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Chilling-Reign/Klara-V2",
-      "page": 19,
+      "page": 18,
       "order": 0,
       "trend": 17.29,
       "images": [
@@ -1767,12 +1724,95 @@
       "code": "SWSH 302",
       "list": "Gen 8",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/SWSH-Black-Star-Promos/Klara-SWSH302",
-      "page": 19,
+      "page": 18,
       "order": 1,
       "trend": 1.66,
       "images": [
         "https://tcgplayer-cdn.tcgplayer.com/product/489692_400w.jpg"
       ]
+    },
+    {
+      "id": "card-LOR118",
+      "name": "Piondragi V",
+      "set": "Verlorener Ursprung",
+      "code": "LOR 118",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Lost-Origin/Drapion-V-V1-LOR118",
+      "trend": 0.68,
+      "images": [
+        "https://assets.tcgdex.net/de/swsh/swsh11/118/low.webp",
+        "https://assets.tcgdex.net/en/swsh/swsh11/118/low.webp",
+        "https://images.pokemontcg.io/swsh11/118.png"
+      ],
+      "priceNote": "Michibinder-Screenshot vom 28.12.2026",
+      "list": "Gen 8",
+      "page": 18,
+      "order": 2
+    },
+    {
+      "id": "567206",
+      "name": "Galarian Slowking",
+      "set": "Schaurige Herrschaft Version 1",
+      "code": "CRE 098",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Chilling-Reign/Galarian-Slowking-V1-CRE098",
+      "page": 18,
+      "order": 3,
+      "trend": 0.5,
+      "images": [
+        "https://assets.tcgdex.net/de/swsh/swsh6/98/low.webp",
+        "https://assets.tcgdex.net/en/swsh/swsh6/98/low.webp"
+      ]
+    },
+    {
+      "id": "card-BST054",
+      "name": "Galar-Flegmon",
+      "set": "Kampfstile",
+      "code": "BST 054",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Battle-Styles/Galarian-Slowpoke-BST54",
+      "trend": 0.08,
+      "images": [
+        "https://assets.tcgdex.net/de/swsh/swsh5/54/low.webp",
+        "https://assets.tcgdex.net/en/swsh/swsh5/54/low.webp",
+        "https://images.pokemontcg.io/swsh5/54.png"
+      ],
+      "priceNote": "Michibinder-Screenshot vom 28.12.2026",
+      "list": "Gen 8",
+      "page": 18,
+      "order": 4
+    },
+    {
+      "id": "card-CRE107",
+      "name": "Cerapendra",
+      "set": "Schaurige Herrschaft",
+      "code": "CRE 107",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Chilling-Reign/Scolipede",
+      "trend": 0.07,
+      "images": [
+        "https://assets.tcgdex.net/de/swsh/swsh6/107/low.webp",
+        "https://assets.tcgdex.net/en/swsh/swsh6/107/low.webp",
+        "https://images.pokemontcg.io/swsh6/107.png"
+      ],
+      "priceNote": "Michibinder-Screenshot vom 28.12.2026",
+      "list": "Gen 8",
+      "page": 18,
+      "order": 5
+    },
+    {
+      "id": "card-SHFSV77",
+      "name": "Galar-Smogmog",
+      "set": "Glänzendes Schicksal",
+      "code": "SHF SV77",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Galarian-Weezing-V2-SHFSV77",
+      "trend": 4.47,
+      "images": [
+        "https://assets.tcgdex.net/de/swsh/swsh4.5/SV077/low.webp",
+        "https://assets.tcgdex.net/en/swsh/swsh4.5/SV077/low.webp",
+        "https://images.pokemontcg.io/swsh45sv/SV077.png"
+      ],
+      "priceNote": "Michibinder-Screenshot vom 28.12.2026",
+      "list": "Gen 8",
+      "page": 18,
+      "order": 6
     },
     {
       "id": "567295",
@@ -1782,7 +1822,7 @@
       "list": "Gen 8",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Chilling-Reign/Avery-V2",
       "page": 19,
-      "order": 2,
+      "order": 0,
       "trend": 3.34,
       "images": [
         "https://assets.tcgdex.net/de/swsh/swsh6/187/low.webp",
@@ -1790,33 +1830,171 @@
       ]
     },
     {
-      "id": "483374",
-      "name": "Galarian Slowbro V",
-      "set": "Flammende Finsternis",
-      "code": "DAA 99",
-      "list": "Gen 8",
-      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Darkness-Ablaze/Galarian-Slowbro-V-DAA99",
-      "page": 19,
-      "order": 3,
-      "trend": 1.12,
+      "id": "card-CRE099",
+      "name": "Galar-Laschoking V",
+      "set": "Schaurige Herrschaft",
+      "code": "CRE 099",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Chilling-Reign/Galarian-Slowking-V-V1-CRE099",
+      "trend": 1.3,
       "images": [
-        "https://assets.tcgdex.net/de/swsh/swsh3/99/low.webp",
-        "https://assets.tcgdex.net/en/swsh/swsh3/99/low.webp"
+        "https://assets.tcgdex.net/de/swsh/swsh6/99/low.webp",
+        "https://assets.tcgdex.net/en/swsh/swsh6/99/low.webp",
+        "https://images.pokemontcg.io/swsh6/99.png"
+      ],
+      "priceNote": "Michibinder-Screenshot vom 28.12.2026",
+      "list": "Gen 8",
+      "page": 19,
+      "order": 1
+    },
+    {
+      "id": "card-CRE054",
+      "name": "Galar-Flegmon",
+      "set": "Schaurige Herrschaft",
+      "code": "CRE 054",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Chilling-Reign/Galarian-Slowpoke-CRE054",
+      "trend": 0.08,
+      "images": [
+        "https://assets.tcgdex.net/de/swsh/swsh6/54/low.webp",
+        "https://assets.tcgdex.net/en/swsh/swsh6/54/low.webp",
+        "https://images.pokemontcg.io/swsh6/54.png"
+      ],
+      "priceNote": "Michibinder-Screenshot vom 28.12.2026",
+      "list": "Gen 8",
+      "page": 19,
+      "order": 2
+    },
+    {
+      "id": "card-CRE167",
+      "name": "Galar-Gallopa V",
+      "set": "Schaurige Herrschaft",
+      "code": "CRE 167",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Chilling-Reign/Galarian-Rapidash-V-V2-CRE167",
+      "trend": 13.54,
+      "images": [
+        "https://assets.tcgdex.net/de/swsh/swsh6/167/low.webp",
+        "https://assets.tcgdex.net/en/swsh/swsh6/167/low.webp",
+        "https://images.pokemontcg.io/swsh6/167.png"
+      ],
+      "priceNote": "Michibinder-Screenshot vom 28.12.2026",
+      "list": "Gen 8",
+      "page": 19,
+      "order": 3
+    },
+    {
+      "id": "card-VIV172",
+      "name": "Simsala V",
+      "set": "Farbenschock",
+      "code": "VIV 172",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Vivid-Voltage/Alakazam-V-VIV172",
+      "trend": 6.52,
+      "images": [
+        "https://assets.tcgdex.net/de/swsh/swsh4/172/low.webp",
+        "https://assets.tcgdex.net/en/swsh/swsh4/172/low.webp",
+        "https://images.pokemontcg.io/swsh4/172.png"
+      ],
+      "priceNote": "Michibinder-Screenshot vom 28.12.2026",
+      "list": "Gen 8",
+      "page": 19,
+      "order": 4
+    },
+    {
+      "id": "card-CEC088",
+      "name": "Fletiamo",
+      "set": "Welten im Wandel",
+      "code": "CEC 088",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Cosmic-Eclipse/Swoobat-CEC88",
+      "trend": 0.9,
+      "images": [
+        "https://assets.tcgdex.net/de/sm/sm12/88/low.webp",
+        "https://assets.tcgdex.net/en/sm/sm12/88/low.webp"
+      ],
+      "priceNote": "Michibinder-Screenshot vom 28.12.2026",
+      "list": "Gen 8",
+      "page": 19,
+      "order": 5
+    },
+    {
+      "id": "608760",
+      "name": "Fokussierter-Stil-Mastrich",
+      "set": "Strahlende Sterne",
+      "code": "BRS TG28",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Brilliant-Stars/Single-Strike-Style-Mustard-BRSTG28",
+      "page": 20,
+      "order": 0,
+      "trend": 1.62,
+      "images": [
+        "https://images.pokemontcg.io/swsh9tg/TG28.png"
       ]
     },
     {
-      "id": "567206",
-      "name": "Galarian Slowking",
-      "set": "Schaurige Herrschaft Version 1",
-      "code": "CRE 098",
+      "id": "608759",
+      "name": "Fließender-Stil-Mastrich",
+      "set": "Strahlende Sterne",
+      "code": "BRS TG27",
       "list": "Gen 8",
-      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Chilling-Reign/Galarian-Slowking-V1-CRE098",
-      "page": 19,
-      "order": 4,
-      "trend": 0.5,
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Brilliant-Stars/Rapid-Strike-Style-Mustard-BRSTG27",
+      "page": 20,
+      "order": 1,
+      "trend": 1.34,
       "images": [
-        "https://assets.tcgdex.net/de/swsh/swsh6/98/low.webp",
-        "https://assets.tcgdex.net/en/swsh/swsh6/98/low.webp"
+        "https://images.pokemontcg.io/swsh9tg/TG27.png"
+      ]
+    },
+    {
+      "id": "608750",
+      "name": "Fokussierter-Angriff-Wulaosu V",
+      "set": "Strahlende Sterne",
+      "code": "BRS TG18",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Brilliant-Stars/Single-Strike-Urshifu-V-BRSTG18",
+      "page": 20,
+      "order": 2,
+      "trend": 4.88,
+      "images": [
+        "https://images.pokemontcg.io/swsh9tg/TG18.png"
+      ]
+    },
+    {
+      "id": "608752",
+      "name": "Fließender-Angriff-Wulaosu V",
+      "set": "Strahlende Sterne",
+      "code": "BRS TG20",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Brilliant-Stars/Rapid-Strike-Urshifu-V-BRSTG20",
+      "page": 20,
+      "order": 3,
+      "trend": 5.05,
+      "images": [
+        "https://images.pokemontcg.io/swsh9tg/TG20.png"
+      ]
+    },
+    {
+      "id": "608751",
+      "name": "Fokussierter-Angriff-Wulaosu VMAX",
+      "set": "Strahlende Sterne Version 1",
+      "code": "BRS TG19",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Brilliant-Stars/Single-Strike-Urshifu-VMAX-V1-BRSTG19",
+      "page": 20,
+      "order": 4,
+      "trend": 6.99,
+      "images": [
+        "https://images.pokemontcg.io/swsh9tg/TG19.png"
+      ]
+    },
+    {
+      "id": "608753",
+      "name": "Fließender-Angriff-Wulaosu VMAX",
+      "set": "Strahlende Sterne Version 1",
+      "code": "BRS TG21",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Brilliant-Stars/Rapid-Strike-Urshifu-VMAX-V1-BRSTG21",
+      "page": 20,
+      "order": 5,
+      "trend": 9.44,
+      "images": [
+        "https://images.pokemontcg.io/swsh9tg/TG21.png"
       ]
     },
     {
@@ -1826,12 +2004,26 @@
       "code": "CRE 197",
       "list": "Gen 8",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Chilling-Reign/Peony-V2",
-      "page": 20,
+      "page": 21,
       "order": 0,
       "trend": 5.51,
       "images": [
         "https://assets.tcgdex.net/de/swsh/swsh6/197/low.webp",
         "https://assets.tcgdex.net/en/swsh/swsh6/197/low.webp"
+      ]
+    },
+    {
+      "id": "879262",
+      "name": "Balgoras",
+      "set": "MEP Black Star Promos Version 1",
+      "code": "MEP 070",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/MEP-Black-Star-Promos/Tyrunt-V1-MEP070",
+      "page": 21,
+      "order": 1,
+      "trend": 2.5,
+      "images": [
+        "https://den-cards.pokellector.com/423/Tyrunt.MEP.70.60176.png"
       ]
     },
     {
@@ -1841,8 +2033,8 @@
       "code": "LOR 184",
       "list": "Gen 8",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Lost-Origin/Galarian-Perrserker-V-V3-LOR184",
-      "page": 20,
-      "order": 1,
+      "page": 21,
+      "order": 2,
       "trend": 25.32,
       "images": [
         "https://assets.tcgdex.net/de/swsh/swsh11/184/low.webp",
@@ -1856,26 +2048,12 @@
       "code": "BRS 096",
       "list": "Gen 8",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Brilliant-Stars/Aggron-V-BRS096",
-      "page": 20,
-      "order": 2,
+      "page": 21,
+      "order": 3,
       "trend": 1.06,
       "images": [
         "https://assets.tcgdex.net/de/swsh/swsh9/096/low.webp",
         "https://assets.tcgdex.net/en/swsh/swsh9/096/low.webp"
-      ]
-    },
-    {
-      "id": "879262",
-      "name": "Balgoras",
-      "set": "MEP Black Star Promos Version 1",
-      "code": "MEP 070",
-      "list": "Gen 8",
-      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/MEP-Black-Star-Promos/Tyrunt-V1-MEP070",
-      "page": 20,
-      "order": 3,
-      "trend": 2.5,
-      "images": [
-        "https://den-cards.pokellector.com/423/Tyrunt.MEP.70.60176.png"
       ]
     },
     {
@@ -1885,7 +2063,7 @@
       "code": "CRE 196",
       "list": "Gen 8",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Chilling-Reign/Peonia-V2",
-      "page": 20,
+      "page": 21,
       "order": 4,
       "trend": 12.57,
       "images": [
@@ -1894,13 +2072,109 @@
       ]
     },
     {
+      "id": "card-ASRTG21",
+      "name": "Zacian V",
+      "set": "Astralglanz",
+      "code": "ASR TG21",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Astral-Radiance/Zacian-V-ASRTG21",
+      "trend": 20.62,
+      "images": [
+        "https://assets.tcgdex.net/de/swsh/swsh10/TG21/low.webp",
+        "https://assets.tcgdex.net/en/swsh/swsh10/TG21/low.webp",
+        "https://images.pokemontcg.io/swsh10tg/TG21.png"
+      ],
+      "priceNote": "Michibinder-Screenshot vom 28.12.2026",
+      "list": "Gen 8",
+      "page": 22,
+      "order": 0
+    },
+    {
+      "id": "682282",
+      "name": "Krarmor V",
+      "set": "Silberne Sturmwinde",
+      "code": "SIT TG18",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Silver-Tempest/Corviknight-V-SITTG18",
+      "page": 22,
+      "order": 1,
+      "trend": 11.03,
+      "images": [
+        "https://images.pokemontcg.io/swsh12tg/TG18.png"
+      ]
+    },
+    {
+      "id": "card-EVS182",
+      "name": "Golgantes V (Alternate Art)",
+      "set": "Drachenwandel",
+      "code": "EVS 182",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Evolving-Skies/Golurk-V-V3",
+      "trend": 24.93,
+      "images": [
+        "https://assets.tcgdex.net/de/swsh/swsh7/182/low.webp",
+        "https://assets.tcgdex.net/en/swsh/swsh7/182/low.webp",
+        "https://images.pokemontcg.io/swsh7/182.png"
+      ],
+      "priceNote": "Michibinder-Screenshot vom 28.12.2026",
+      "list": "Gen 8",
+      "page": 22,
+      "order": 2
+    },
+    {
+      "id": "card-FST266",
+      "name": "Intelleon VMAX (Alternate Art)",
+      "set": "Fusionsangriff",
+      "code": "FST 266",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Fusion-Strike/Inteleon-VMAX-V2",
+      "trend": 26.62,
+      "images": [
+        "https://assets.tcgdex.net/de/swsh/swsh8/266/low.webp",
+        "https://assets.tcgdex.net/en/swsh/swsh8/266/low.webp",
+        "https://images.pokemontcg.io/swsh8/266.png"
+      ],
+      "priceNote": "Michibinder-Screenshot vom 28.12.2026",
+      "list": "Gen 8",
+      "page": 22,
+      "order": 3
+    },
+    {
+      "id": "907742",
+      "name": "Riffex",
+      "set": "30 Jahre Version 2",
+      "code": "30C 134",
+      "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/30th-Celebration/Toxtricity-V2-30C134",
+      "page": 22,
+      "order": 4,
+      "trend": 1.61,
+      "images": [
+        "https://assets.tcgdex.net/de/me/30th/134/low.webp",
+        "https://assets.tcgdex.net/en/me/30th/134/low.webp"
+      ]
+    },
+    {
+      "id": "card-ASC245",
+      "name": "Galar-Barrikadax",
+      "set": "Erhabene Helden",
+      "code": "ASC 245",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Ascended-Heroes/Galarian-Obstagoon-V2-ASC245",
+      "trend": 3.08,
+      "images": [
+        "https://assets.tcgdex.net/de/me/me02.5/245/low.webp",
+        "https://assets.tcgdex.net/en/me/me02.5/245/low.webp"
+      ],
+      "priceNote": "Michibinder-Screenshot vom 28.12.2026",
+      "list": "Gen 8",
+      "page": 22,
+      "order": 5
+    },
+    {
       "id": "682287",
       "name": "Freunde aus Galar",
       "set": "Silberne Sturmwinde",
       "code": "SIT TG23",
       "list": "Gen 8",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Silver-Tempest/Friends-in-Galar-SITTG23",
-      "page": 21,
+      "page": 23,
       "order": 0,
       "trend": 5.73,
       "images": [
@@ -1914,7 +2188,7 @@
       "code": "RCL 175",
       "list": "Gen 8",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Rebel-Clash/Rillaboom-V-V2-RCL175",
-      "page": 21,
+      "page": 23,
       "order": 1,
       "trend": 4.09,
       "images": [
@@ -1929,7 +2203,7 @@
       "code": "RCL 178",
       "list": "Gen 8",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Rebel-Clash/Cinderace-V-V2-RCL178",
-      "page": 21,
+      "page": 23,
       "order": 2,
       "trend": 8.23,
       "images": [
@@ -1944,7 +2218,7 @@
       "code": "RCL 180",
       "list": "Gen 8",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Rebel-Clash/Inteleon-V-V2-RCL180",
-      "page": 21,
+      "page": 23,
       "order": 3,
       "trend": 4.31,
       "images": [
@@ -1957,9 +2231,9 @@
       "name": "Riffex",
       "set": "Fatale Flammen Version 2",
       "code": "PFL 103",
-      "list": "Gen 8",
+      "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Phantasmal-Flames/Toxtricity-V2-PFL103",
-      "page": 22,
+      "page": 24,
       "order": 0,
       "trend": 1.41,
       "images": [
@@ -1972,9 +2246,9 @@
       "name": "Riffex",
       "set": "Paldeas Schicksale",
       "code": "PAF 141",
-      "list": "Gen 8",
+      "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Paldean-Fates/Toxtricity-PAF141",
-      "page": 22,
+      "page": 24,
       "order": 1,
       "trend": 2.45,
       "images": [
@@ -1987,9 +2261,9 @@
       "name": "Toxel",
       "set": "Clash der Rebellen",
       "code": "RCL 68",
-      "list": "Gen 8",
+      "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Rebel-Clash/Toxel-RCL68",
-      "page": 22,
+      "page": 24,
       "order": 2,
       "trend": 0.07,
       "images": [
@@ -1998,28 +2272,30 @@
       ]
     },
     {
-      "id": "907742",
+      "id": "card-FST108",
       "name": "Riffex",
-      "set": "30 Jahre Version 2",
-      "code": "30C 134",
-      "list": "Gen 8",
-      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/30th-Celebration/Toxtricity-V2-30C134",
-      "page": 22,
-      "order": 3,
-      "trend": 1.61,
+      "set": "Fusionsangriff",
+      "code": "FST 108",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Fusion-Strike/Toxtricity-V2",
+      "trend": 0.13,
       "images": [
-        "https://assets.tcgdex.net/de/me/30th/134/low.webp",
-        "https://assets.tcgdex.net/en/me/30th/134/low.webp"
-      ]
+        "https://assets.tcgdex.net/de/swsh/swsh8/108/low.webp",
+        "https://assets.tcgdex.net/en/swsh/swsh8/108/low.webp",
+        "https://images.pokemontcg.io/swsh8/108.png"
+      ],
+      "priceNote": "Cardmarket-Suchindex, älterer Stand",
+      "list": "Gen 8-2",
+      "page": 24,
+      "order": 3
     },
     {
       "id": "751679",
       "name": "Toxel",
       "set": "Paldeas Schicksale",
       "code": "PAF 140",
-      "list": "Gen 8",
+      "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Paldean-Fates/Toxel-PAF140",
-      "page": 22,
+      "page": 24,
       "order": 4,
       "trend": 2.47,
       "images": [
@@ -2032,9 +2308,9 @@
       "name": "Toxel",
       "set": "Glänzendes Schicksal",
       "code": "SHF SV41",
-      "list": "Gen 8",
+      "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Toxel",
-      "page": 22,
+      "page": 24,
       "order": 5,
       "trend": 4.51,
       "images": [
@@ -2046,9 +2322,9 @@
       "name": "Snomnom",
       "set": "Glänzendes Schicksal Version 2",
       "code": "SHF SV33",
-      "list": "Gen 8",
+      "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Snom-V2",
-      "page": 23,
+      "page": 25,
       "order": 0,
       "trend": 3.2,
       "images": [
@@ -2060,9 +2336,9 @@
       "name": "Mottineva",
       "set": "Glänzendes Schicksal Version 2",
       "code": "SHF SV34",
-      "list": "Gen 8",
+      "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Frosmoth-V2-SHFSV34",
-      "page": 23,
+      "page": 25,
       "order": 1,
       "trend": 3.47,
       "images": [
@@ -2074,9 +2350,9 @@
       "name": "Snomnom",
       "set": "Glänzendes Schicksal",
       "code": "SHF 29",
-      "list": "Gen 8",
+      "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Snom",
-      "page": 23,
+      "page": 25,
       "order": 2,
       "trend": 0.05,
       "images": [
@@ -2089,9 +2365,9 @@
       "name": "Kubuin",
       "set": "Glänzendes Schicksal",
       "code": "SHF SV35",
-      "list": "Gen 8",
+      "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Eiscue-SHFSV35",
-      "page": 23,
+      "page": 25,
       "order": 3,
       "trend": 3.16,
       "images": [
@@ -2103,7 +2379,7 @@
       "name": "Kubuin",
       "set": "SWSH Black Star Promos",
       "code": "SWSH 128",
-      "list": "Gen 8",
+      "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/SWSH-Black-Star-Promos/Eiscue",
       "trend": 0.23,
       "images": [
@@ -2111,7 +2387,7 @@
         "https://images.pokemontcg.io/swshp/SWSH128.png"
       ],
       "priceNote": "Cardmarket-Suchindex, Abruf 20.12.2026 (Cache 2–3 Monate alt)",
-      "page": 23,
+      "page": 25,
       "order": 4
     },
     {
@@ -2119,9 +2395,9 @@
       "name": "Knapfel",
       "set": "Glänzendes Schicksal",
       "code": "SHF SV12",
-      "list": "Gen 8",
+      "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Applin",
-      "page": 24,
+      "page": 26,
       "order": 0,
       "trend": 4.24,
       "images": [
@@ -2133,9 +2409,9 @@
       "name": "Knapfel",
       "set": "Maskerade im Zwielicht Version 2",
       "code": "TWM 185",
-      "list": "Gen 8",
+      "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Twilight-Masquerade/Applin-V2-TWM185",
-      "page": 24,
+      "page": 26,
       "order": 1,
       "trend": 8.21,
       "images": [
@@ -2148,9 +2424,9 @@
       "name": "Schlapfel",
       "set": "Glänzendes Schicksal",
       "code": "SHF SV14",
-      "list": "Gen 8",
+      "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Appletun-SHFSV14",
-      "page": 24,
+      "page": 26,
       "order": 2,
       "trend": 4.03,
       "images": [
@@ -2162,9 +2438,9 @@
       "name": "Schlapfel",
       "set": "Stürmische Funken Version 1",
       "code": "SSP 140",
-      "list": "Gen 8",
+      "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Surging-Sparks/Appletun-V1-SSP140",
-      "page": 24,
+      "page": 26,
       "order": 3,
       "trend": 0.04,
       "images": [
@@ -2177,9 +2453,9 @@
       "name": "Drapfel",
       "set": "Glänzendes Schicksal",
       "code": "SHF SV13",
-      "list": "Gen 8",
+      "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Flapple-SHFSV13",
-      "page": 24,
+      "page": 26,
       "order": 4,
       "trend": 3.48,
       "images": [
@@ -2193,7 +2469,7 @@
       "code": "EVS 016",
       "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Evolving-Skies/Eldegoss-V1-EVS016",
-      "page": 25,
+      "page": 27,
       "order": 0,
       "trend": 0.31,
       "images": [
@@ -2208,7 +2484,7 @@
       "code": "CPA 5",
       "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Champions-Path/Eldegoss-V-CPA5",
-      "page": 25,
+      "page": 27,
       "order": 1,
       "trend": 1.11,
       "images": [
@@ -2223,7 +2499,7 @@
       "code": "SHF SV104",
       "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Dubwool",
-      "page": 25,
+      "page": 27,
       "order": 2,
       "trend": 2.72,
       "images": [
@@ -2237,7 +2513,7 @@
       "code": "SWSH 084",
       "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/SWSH-Black-Star-Promos/Eldegoss-V-V1-SWSH084",
-      "page": 25,
+      "page": 27,
       "order": 3,
       "trend": 1.36,
       "images": [
@@ -2252,7 +2528,7 @@
       "code": "SHF SV103",
       "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Wooloo",
-      "page": 25,
+      "page": 27,
       "order": 4,
       "trend": 2.58,
       "images": [
@@ -2266,7 +2542,7 @@
       "code": "CRZ 121",
       "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Crown-Zenith/Wooloo-CRZ121",
-      "page": 25,
+      "page": 27,
       "order": 5,
       "trend": 0.07,
       "images": [
@@ -2281,7 +2557,7 @@
       "code": "CPA 46",
       "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Champions-Path/Nickit-CPA46",
-      "page": 26,
+      "page": 28,
       "order": 0,
       "trend": 0.05,
       "images": [
@@ -2296,7 +2572,7 @@
       "code": "SHF SV81",
       "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Nickit-V2-SHFSV81",
-      "page": 26,
+      "page": 28,
       "order": 1,
       "trend": 2.7,
       "images": [
@@ -2310,7 +2586,7 @@
       "code": "SHF SV82",
       "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Thievul-V2",
-      "page": 26,
+      "page": 28,
       "order": 2,
       "trend": 2.85,
       "images": [
@@ -2324,7 +2600,7 @@
       "code": "SHF SV101",
       "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Rookidee-V2",
-      "page": 26,
+      "page": 28,
       "order": 3,
       "trend": 3.38,
       "images": [
@@ -2338,7 +2614,7 @@
       "code": "SHF SV102",
       "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Corvisquire",
-      "page": 26,
+      "page": 28,
       "order": 4,
       "trend": 2.44,
       "images": [
@@ -2346,18 +2622,21 @@
       ]
     },
     {
-      "id": "682282",
+      "id": "card-BST156",
       "name": "Krarmor V",
-      "set": "Silberne Sturmwinde",
-      "code": "SIT TG18",
-      "list": "Gen 8-2",
-      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Silver-Tempest/Corviknight-V-SITTG18",
-      "page": 26,
-      "order": 5,
-      "trend": 11.03,
+      "set": "Kampfstile",
+      "code": "BST 156",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Battle-Styles/Corviknight-V-V2",
+      "trend": null,
       "images": [
-        "https://images.pokemontcg.io/swsh12tg/TG18.png"
-      ]
+        "https://assets.tcgdex.net/de/swsh/swsh5/156/low.webp",
+        "https://assets.tcgdex.net/en/swsh/swsh5/156/low.webp",
+        "https://images.pokemontcg.io/swsh5/156.png"
+      ],
+      "priceNote": "Noch kein verifizierter Trendpreis",
+      "list": "Gen 8-2",
+      "page": 28,
+      "order": 5
     },
     {
       "id": "539703",
@@ -2366,7 +2645,7 @@
       "code": "SHF SV63",
       "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Galarian-Farfetchd-V2",
-      "page": 27,
+      "page": 29,
       "order": 0,
       "trend": 3.98,
       "images": [
@@ -2380,7 +2659,7 @@
       "code": "SHF SV64",
       "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Galarian-Sirfetchd-V2",
-      "page": 27,
+      "page": 29,
       "order": 1,
       "trend": 1.99,
       "images": [
@@ -2394,39 +2673,11 @@
       "code": "SHF SV87",
       "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Galarian-Perrserker-SHFSV87",
-      "page": 27,
+      "page": 29,
       "order": 2,
       "trend": 2.56,
       "images": [
         "https://images.pokemontcg.io/swsh45sv/SV087.png"
-      ]
-    },
-    {
-      "id": "539828",
-      "name": "Galar-Flunschlik",
-      "set": "Glänzendes Schicksal",
-      "code": "SHF SV88",
-      "list": "Gen 8-2",
-      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Galarian-Stunfisk-SHFSV88",
-      "page": 27,
-      "order": 3,
-      "trend": 2.19,
-      "images": [
-        "https://images.pokemontcg.io/swsh45sv/SV088.png"
-      ]
-    },
-    {
-      "id": "539623",
-      "name": "Galar-Gallopa",
-      "set": "Glänzendes Schicksal",
-      "code": "SHF SV48",
-      "list": "Gen 8-2",
-      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Galarian-Rapidash-SHFSV48",
-      "page": 27,
-      "order": 4,
-      "trend": 8.16,
-      "images": [
-        "https://images.pokemontcg.io/swsh45sv/SV048.png"
       ]
     },
     {
@@ -2436,11 +2687,39 @@
       "code": "SHF SV47",
       "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Galarian-Ponyta",
-      "page": 27,
-      "order": 5,
+      "page": 29,
+      "order": 3,
       "trend": 14.55,
       "images": [
         "https://images.pokemontcg.io/swsh45sv/SV047.png"
+      ]
+    },
+    {
+      "id": "539623",
+      "name": "Galar-Gallopa",
+      "set": "Glänzendes Schicksal",
+      "code": "SHF SV48",
+      "list": "Gen 8-2",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Galarian-Rapidash-SHFSV48",
+      "page": 29,
+      "order": 4,
+      "trend": 8.16,
+      "images": [
+        "https://images.pokemontcg.io/swsh45sv/SV048.png"
+      ]
+    },
+    {
+      "id": "539828",
+      "name": "Galar-Flunschlik",
+      "set": "Glänzendes Schicksal",
+      "code": "SHF SV88",
+      "list": "Gen 8-2",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Galarian-Stunfisk-SHFSV88",
+      "page": 29,
+      "order": 5,
+      "trend": 2.19,
+      "images": [
+        "https://images.pokemontcg.io/swsh45sv/SV088.png"
       ]
     },
     {
@@ -2450,7 +2729,7 @@
       "code": "PRE 165",
       "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Prismatic-Evolutions/Dragapult-ex-V2-PRE165",
-      "page": 28,
+      "page": 30,
       "order": 0,
       "trend": 56.39,
       "images": [
@@ -2465,7 +2744,7 @@
       "code": "SHF SV60",
       "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Dreepy-V2",
-      "page": 28,
+      "page": 30,
       "order": 1,
       "trend": 4.41,
       "images": [
@@ -2479,7 +2758,7 @@
       "code": "ASC 248",
       "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Ascended-Heroes/Drakloak-V2-ASC248",
-      "page": 28,
+      "page": 30,
       "order": 2,
       "trend": 3.95,
       "images": [
@@ -2494,7 +2773,7 @@
       "code": "SHF SV61",
       "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Drakloak-V2",
-      "page": 28,
+      "page": 30,
       "order": 3,
       "trend": 1.42,
       "images": [
@@ -2508,7 +2787,7 @@
       "code": "SHF SV62",
       "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Shining-Fates/Dragapult-V2-SHFSV62",
-      "page": 28,
+      "page": 30,
       "order": 4,
       "trend": 2.51,
       "images": [
@@ -2522,7 +2801,7 @@
       "code": "ASC 247",
       "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Ascended-Heroes/Dreepy-V2-ASC247",
-      "page": 28,
+      "page": 30,
       "order": 5,
       "trend": 3.71,
       "images": [
@@ -2537,7 +2816,7 @@
       "code": "VIV 82",
       "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Vivid-Voltage/Zacian-VIV82",
-      "page": 29,
+      "page": 31,
       "order": 0,
       "trend": 8.16,
       "images": [
@@ -2552,7 +2831,7 @@
       "code": "VIV 102",
       "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Vivid-Voltage/Zamazenta-VIV102",
-      "page": 29,
+      "page": 31,
       "order": 1,
       "trend": 6.28,
       "images": [
@@ -2567,7 +2846,7 @@
       "code": "RCL 139",
       "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Rebel-Clash/Zacian-RCL139",
-      "page": 29,
+      "page": 31,
       "order": 2,
       "trend": 0.82,
       "images": [
@@ -2582,7 +2861,7 @@
       "code": "RCL 140",
       "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Rebel-Clash/Zamazenta-RCL140",
-      "page": 29,
+      "page": 31,
       "order": 3,
       "trend": 0.89,
       "images": [
@@ -2597,7 +2876,7 @@
       "code": "PFL 100",
       "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Phantasmal-Flames/Zacian-V2-PFL100",
-      "page": 29,
+      "page": 31,
       "order": 4,
       "trend": 2.65,
       "images": [
@@ -2610,7 +2889,7 @@
       "name": "Galar-Zapdos V",
       "set": "Strahlende Sterne",
       "code": "BRS 182",
-      "list": "Gen 8",
+      "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Brilliant-Stars/Galarian-Zapdos-V-BRS182",
       "trend": 10.15,
       "images": [
@@ -2618,7 +2897,7 @@
         "https://images.pokemontcg.io/swsh9/182.png"
       ],
       "priceNote": "Cardmarket-Suchindex, Abruf 20.12.2026 (Cache 2–3 Monate alt)",
-      "page": 30,
+      "page": 32,
       "order": 0
     },
     {
@@ -2626,7 +2905,7 @@
       "name": "Zamazenta V",
       "set": "Schwert & Schild",
       "code": "SSH 212",
-      "list": "Gen 8",
+      "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Sword-Shield/Zamazenta-V-V3-SSH212",
       "trend": 17.59,
       "images": [
@@ -2634,7 +2913,7 @@
         "https://images.pokemontcg.io/swsh1/212.png"
       ],
       "priceNote": "Cardmarket-Suchindex, Abruf 20.12.2026 (Cache 2–3 Monate alt)",
-      "page": 30,
+      "page": 32,
       "order": 1
     },
     {
@@ -2642,7 +2921,7 @@
       "name": "Galar-Arktos V",
       "set": "Strahlende Sterne",
       "code": "BRS 181",
-      "list": "Gen 8",
+      "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Brilliant-Stars/Galarian-Articuno-V-BRS181",
       "trend": 11.55,
       "images": [
@@ -2650,7 +2929,7 @@
         "https://images.pokemontcg.io/swsh9/181.png"
       ],
       "priceNote": "Cardmarket-Suchindex, Abruf 20.12.2026 (Cache 2–3 Monate alt)",
-      "page": 30,
+      "page": 32,
       "order": 2
     },
     {
@@ -2658,7 +2937,7 @@
       "name": "Zacian V",
       "set": "Schwert & Schild",
       "code": "SSH 211",
-      "list": "Gen 8",
+      "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Sword-Shield/Zacian-V-V3-SSH211",
       "trend": 23.39,
       "images": [
@@ -2666,7 +2945,7 @@
         "https://images.pokemontcg.io/swsh1/211.png"
       ],
       "priceNote": "Cardmarket-Suchindex, Abruf 20.12.2026 (Cache 2–3 Monate alt)",
-      "page": 30,
+      "page": 32,
       "order": 3
     },
     {
@@ -2674,7 +2953,7 @@
       "name": "Galar-Lavados V",
       "set": "Strahlende Sterne",
       "code": "BRS 183",
-      "list": "Gen 8",
+      "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Brilliant-Stars/Galarian-Moltres-V-BRS183",
       "trend": 13.18,
       "images": [
@@ -2682,7 +2961,7 @@
         "https://images.pokemontcg.io/swsh9/183.png"
       ],
       "priceNote": "Cardmarket-Suchindex, Abruf 20.12.2026 (Cache 2–3 Monate alt)",
-      "page": 30,
+      "page": 32,
       "order": 4
     },
     {
@@ -2690,7 +2969,7 @@
       "name": "Galar-Barrikadax",
       "set": "Farbenschock",
       "code": "VIV 198",
-      "list": "Gen 8",
+      "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Vivid-Voltage/Galarian-Obstagoon-VIV198",
       "trend": 8.01,
       "images": [
@@ -2698,7 +2977,7 @@
         "https://images.pokemontcg.io/swsh4/198.png"
       ],
       "priceNote": "Cardmarket-Suchindex, Abruf 20.12.2026 (Cache 2–3 Monate alt)",
-      "page": 30,
+      "page": 32,
       "order": 5
     },
     {
@@ -2706,7 +2985,7 @@
       "name": "Mottineva",
       "set": "Clash der Rebellen",
       "code": "RCL 204",
-      "list": "Gen 8",
+      "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Rebel-Clash/Frosmoth-RCL204",
       "trend": 13.27,
       "images": [
@@ -2714,7 +2993,7 @@
         "https://images.pokemontcg.io/swsh2/204.png"
       ],
       "priceNote": "Cardmarket-Suchindex, Abruf 20.12.2026 (Cache 2–3 Monate alt)",
-      "page": 30,
+      "page": 32,
       "order": 6
     },
     {
@@ -2722,7 +3001,7 @@
       "name": "Riffex VMAX",
       "set": "Clash der Rebellen",
       "code": "RCL 196",
-      "list": "Gen 8",
+      "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Rebel-Clash/Toxtricity-VMAX-V2-RCL196",
       "trend": 10.16,
       "images": [
@@ -2730,7 +3009,7 @@
         "https://images.pokemontcg.io/swsh2/196.png"
       ],
       "priceNote": "Cardmarket-Suchindex, Abruf 20.12.2026 (Cache 2–3 Monate alt)",
-      "page": 31,
+      "page": 33,
       "order": 0
     },
     {
@@ -2738,7 +3017,7 @@
       "name": "Gortrom VMAX",
       "set": "Clash der Rebellen",
       "code": "RCL 193",
-      "list": "Gen 8",
+      "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Rebel-Clash/Rillaboom-VMAX-V2-RCL193",
       "trend": 10.71,
       "images": [
@@ -2746,7 +3025,7 @@
         "https://images.pokemontcg.io/swsh2/193.png"
       ],
       "priceNote": "Cardmarket-Suchindex, Abruf 20.12.2026 (Cache 2–3 Monate alt)",
-      "page": 31,
+      "page": 33,
       "order": 1
     },
     {
@@ -2754,7 +3033,7 @@
       "name": "Infernopod VMAX",
       "set": "Flammende Finsternis",
       "code": "DAA 191",
-      "list": "Gen 8",
+      "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Darkness-Ablaze/Centiskorch-VMAX-V2-DAA191",
       "trend": 5.23,
       "images": [
@@ -2762,7 +3041,7 @@
         "https://images.pokemontcg.io/swsh3/191.png"
       ],
       "priceNote": "Cardmarket-Suchindex, Abruf 20.12.2026 (Cache 2–3 Monate alt)",
-      "page": 31,
+      "page": 33,
       "order": 2
     },
     {
@@ -2770,7 +3049,7 @@
       "name": "Liberlo VMAX",
       "set": "Clash der Rebellen",
       "code": "RCL 194",
-      "list": "Gen 8",
+      "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Rebel-Clash/Cinderace-VMAX-V2-RCL194",
       "trend": 14.47,
       "images": [
@@ -2778,7 +3057,7 @@
         "https://images.pokemontcg.io/swsh2/194.png"
       ],
       "priceNote": "Cardmarket-Suchindex, Abruf 20.12.2026 (Cache 2–3 Monate alt)",
-      "page": 31,
+      "page": 33,
       "order": 3
     },
     {
@@ -2786,7 +3065,7 @@
       "name": "Kamalm VMAX",
       "set": "Weg des Champs",
       "code": "CPA 75",
-      "list": "Gen 8",
+      "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Champions-Path/Drednaw-VMAX-V2-CPA75",
       "trend": 6.33,
       "images": [
@@ -2794,7 +3073,7 @@
         "https://images.pokemontcg.io/swsh35/75.png"
       ],
       "priceNote": "Cardmarket-Suchindex, Abruf 20.12.2026 (Cache 2–3 Monate alt)",
-      "page": 31,
+      "page": 33,
       "order": 4
     },
     {
@@ -2802,7 +3081,7 @@
       "name": "Intelleon VMAX",
       "set": "Clash der Rebellen",
       "code": "RCL 195",
-      "list": "Gen 8",
+      "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Rebel-Clash/Inteleon-VMAX-V2-RCL195",
       "trend": 12.94,
       "images": [
@@ -2810,7 +3089,7 @@
         "https://images.pokemontcg.io/swsh2/195.png"
       ],
       "priceNote": "Cardmarket-Suchindex, Abruf 20.12.2026 (Cache 2–3 Monate alt)",
-      "page": 31,
+      "page": 33,
       "order": 5
     },
     {
@@ -2818,7 +3097,7 @@
       "name": "Durengard VMAX",
       "set": "Farbenschock",
       "code": "VIV 190",
-      "list": "Gen 8",
+      "list": "Gen 8-2",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Vivid-Voltage/Aegislash-VMAX-V2-VIV190",
       "trend": 9.74,
       "images": [
@@ -2826,7 +3105,7 @@
         "https://images.pokemontcg.io/swsh4/190.png"
       ],
       "priceNote": "Cardmarket-Suchindex, Abruf 20.12.2026 (Cache 2–3 Monate alt)",
-      "page": 31,
+      "page": 33,
       "order": 6
     }
   ],
