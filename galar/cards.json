@@ -1703,21 +1703,6 @@
       "priceNote": "Cardmarket-Suchindex, Abruf 27.12.2026 (Cache ca. 3 Monate alt)"
     },
     {
-      "id": "567302",
-      "name": "Sophora",
-      "set": "Schaurige Herrschaft Version 2",
-      "code": "CRE 194",
-      "list": "Gen 8",
-      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Chilling-Reign/Klara-V2",
-      "page": 18,
-      "order": 0,
-      "trend": 17.29,
-      "images": [
-        "https://assets.tcgdex.net/de/swsh/swsh6/194/low.webp",
-        "https://assets.tcgdex.net/en/swsh/swsh6/194/low.webp"
-      ]
-    },
-    {
       "id": "703140",
       "name": "Sophora",
       "set": "SWSH Black Star Promos",
@@ -1725,28 +1710,26 @@
       "list": "Gen 8",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/SWSH-Black-Star-Promos/Klara-SWSH302",
       "page": 18,
-      "order": 1,
+      "order": 0,
       "trend": 1.66,
       "images": [
         "https://tcgplayer-cdn.tcgplayer.com/product/489692_400w.jpg"
       ]
     },
     {
-      "id": "card-LOR118",
-      "name": "Piondragi V",
-      "set": "Verlorener Ursprung",
-      "code": "LOR 118",
-      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Lost-Origin/Drapion-V-V1-LOR118",
-      "trend": 0.68,
-      "images": [
-        "https://assets.tcgdex.net/de/swsh/swsh11/118/low.webp",
-        "https://assets.tcgdex.net/en/swsh/swsh11/118/low.webp",
-        "https://images.pokemontcg.io/swsh11/118.png"
-      ],
-      "priceNote": "Michibinder-Screenshot vom 28.12.2026",
+      "id": "567302",
+      "name": "Sophora",
+      "set": "Schaurige Herrschaft Version 2",
+      "code": "CRE 194",
       "list": "Gen 8",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Chilling-Reign/Klara-V2",
       "page": 18,
-      "order": 2
+      "order": 1,
+      "trend": 17.29,
+      "images": [
+        "https://assets.tcgdex.net/de/swsh/swsh6/194/low.webp",
+        "https://assets.tcgdex.net/en/swsh/swsh6/194/low.webp"
+      ]
     },
     {
       "id": "567206",
@@ -1756,46 +1739,12 @@
       "list": "Gen 8",
       "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Chilling-Reign/Galarian-Slowking-V1-CRE098",
       "page": 18,
-      "order": 3,
+      "order": 2,
       "trend": 0.5,
       "images": [
         "https://assets.tcgdex.net/de/swsh/swsh6/98/low.webp",
         "https://assets.tcgdex.net/en/swsh/swsh6/98/low.webp"
       ]
-    },
-    {
-      "id": "card-BST054",
-      "name": "Galar-Flegmon",
-      "set": "Kampfstile",
-      "code": "BST 054",
-      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Battle-Styles/Galarian-Slowpoke-BST54",
-      "trend": 0.08,
-      "images": [
-        "https://assets.tcgdex.net/de/swsh/swsh5/54/low.webp",
-        "https://assets.tcgdex.net/en/swsh/swsh5/54/low.webp",
-        "https://images.pokemontcg.io/swsh5/54.png"
-      ],
-      "priceNote": "Michibinder-Screenshot vom 28.12.2026",
-      "list": "Gen 8",
-      "page": 18,
-      "order": 4
-    },
-    {
-      "id": "card-CRE107",
-      "name": "Cerapendra",
-      "set": "Schaurige Herrschaft",
-      "code": "CRE 107",
-      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Chilling-Reign/Scolipede",
-      "trend": 0.07,
-      "images": [
-        "https://assets.tcgdex.net/de/swsh/swsh6/107/low.webp",
-        "https://assets.tcgdex.net/en/swsh/swsh6/107/low.webp",
-        "https://images.pokemontcg.io/swsh6/107.png"
-      ],
-      "priceNote": "Michibinder-Screenshot vom 28.12.2026",
-      "list": "Gen 8",
-      "page": 18,
-      "order": 5
     },
     {
       "id": "card-SHFSV77",
@@ -1812,7 +1761,40 @@
       "priceNote": "Michibinder-Screenshot vom 28.12.2026",
       "list": "Gen 8",
       "page": 18,
-      "order": 6
+      "order": 3
+    },
+    {
+      "id": "card-LOR182",
+      "name": "Piondragi V",
+      "set": "Verlorener Ursprung",
+      "code": "LOR 182",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Lost-Origin/Drapion-V-V2-LOR182",
+      "trend": 1.72,
+      "images": [
+        "https://assets.tcgdex.net/de/swsh/swsh11/182/low.webp",
+        "https://assets.tcgdex.net/en/swsh/swsh11/182/low.webp",
+        "https://images.pokemontcg.io/swsh11/182.png"
+      ],
+      "priceNote": "Michibinder-Screenshot vom 28.12.2026",
+      "list": "Gen 8",
+      "page": 18,
+      "order": 4
+    },
+    {
+      "id": "card-BLK134",
+      "name": "Cerapendra",
+      "set": "Schwarze Blitze",
+      "code": "BLK 134",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Black-Bolt/Scolipede-V2-BLK134",
+      "trend": 26.16,
+      "images": [
+        "https://assets.tcgdex.net/de/sv/sv10.5b/134/low.webp",
+        "https://assets.tcgdex.net/en/sv/sv10.5b/134/low.webp"
+      ],
+      "priceNote": "Michibinder-Screenshot vom 28.12.2026",
+      "list": "Gen 8",
+      "page": 18,
+      "order": 5
     },
     {
       "id": "567295",
@@ -1830,21 +1812,54 @@
       ]
     },
     {
-      "id": "card-CRE099",
-      "name": "Galar-Laschoking V",
+      "id": "card-CRE179",
+      "name": "Galar-Laschoking V (Alternate Art)",
       "set": "Schaurige Herrschaft",
-      "code": "CRE 099",
-      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Chilling-Reign/Galarian-Slowking-V-V1-CRE099",
-      "trend": 1.3,
+      "code": "CRE 179",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Chilling-Reign/Galarian-Slowking-V-V3-CRE179",
+      "trend": 96.57,
       "images": [
-        "https://assets.tcgdex.net/de/swsh/swsh6/99/low.webp",
-        "https://assets.tcgdex.net/en/swsh/swsh6/99/low.webp",
-        "https://images.pokemontcg.io/swsh6/99.png"
+        "https://assets.tcgdex.net/de/swsh/swsh6/179/low.webp",
+        "https://assets.tcgdex.net/en/swsh/swsh6/179/low.webp",
+        "https://images.pokemontcg.io/swsh6/179.png"
       ],
       "priceNote": "Michibinder-Screenshot vom 28.12.2026",
       "list": "Gen 8",
       "page": 19,
       "order": 1
+    },
+    {
+      "id": "card-MEP009",
+      "name": "Simsala",
+      "set": "MEP Black Star Promos",
+      "code": "MEP 009",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/MEP-Black-Star-Promos/Alakazam-V4-MEP009",
+      "trend": 10.38,
+      "images": [
+        "https://assets.tcgdex.net/de/me/mep/009/low.webp",
+        "https://assets.tcgdex.net/en/me/mep/009/low.webp"
+      ],
+      "priceNote": "Michibinder-Screenshot vom 28.12.2026",
+      "list": "Gen 8",
+      "page": 19,
+      "order": 2
+    },
+    {
+      "id": "card-SSH082",
+      "name": "Galar-Gallopa",
+      "set": "Schwert & Schild",
+      "code": "SSH 082",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Sword-Shield/Galarian-Rapidash-SSH82",
+      "trend": 4.34,
+      "images": [
+        "https://assets.tcgdex.net/de/swsh/swsh1/82/low.webp",
+        "https://assets.tcgdex.net/en/swsh/swsh1/82/low.webp",
+        "https://images.pokemontcg.io/swsh1/82.png"
+      ],
+      "priceNote": "Michibinder-Screenshot vom 28.12.2026",
+      "list": "Gen 8",
+      "page": 19,
+      "order": 3
     },
     {
       "id": "card-CRE054",
@@ -1857,40 +1872,6 @@
         "https://assets.tcgdex.net/de/swsh/swsh6/54/low.webp",
         "https://assets.tcgdex.net/en/swsh/swsh6/54/low.webp",
         "https://images.pokemontcg.io/swsh6/54.png"
-      ],
-      "priceNote": "Michibinder-Screenshot vom 28.12.2026",
-      "list": "Gen 8",
-      "page": 19,
-      "order": 2
-    },
-    {
-      "id": "card-CRE167",
-      "name": "Galar-Gallopa V",
-      "set": "Schaurige Herrschaft",
-      "code": "CRE 167",
-      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Chilling-Reign/Galarian-Rapidash-V-V2-CRE167",
-      "trend": 13.54,
-      "images": [
-        "https://assets.tcgdex.net/de/swsh/swsh6/167/low.webp",
-        "https://assets.tcgdex.net/en/swsh/swsh6/167/low.webp",
-        "https://images.pokemontcg.io/swsh6/167.png"
-      ],
-      "priceNote": "Michibinder-Screenshot vom 28.12.2026",
-      "list": "Gen 8",
-      "page": 19,
-      "order": 3
-    },
-    {
-      "id": "card-VIV172",
-      "name": "Simsala V",
-      "set": "Farbenschock",
-      "code": "VIV 172",
-      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Vivid-Voltage/Alakazam-V-VIV172",
-      "trend": 6.52,
-      "images": [
-        "https://assets.tcgdex.net/de/swsh/swsh4/172/low.webp",
-        "https://assets.tcgdex.net/en/swsh/swsh4/172/low.webp",
-        "https://images.pokemontcg.io/swsh4/172.png"
       ],
       "priceNote": "Michibinder-Screenshot vom 28.12.2026",
       "list": "Gen 8",
