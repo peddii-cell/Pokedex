@@ -2072,16 +2072,16 @@
       ]
     },
     {
-      "id": "card-ASRTG21",
-      "name": "Zacian V",
-      "set": "Astralglanz",
-      "code": "ASR TG21",
-      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Astral-Radiance/Zacian-V-ASRTG21",
-      "trend": 20.62,
+      "id": "card-FST266",
+      "name": "Intelleon VMAX (Alternate Art)",
+      "set": "Fusionsangriff",
+      "code": "FST 266",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Fusion-Strike/Inteleon-VMAX-V2",
+      "trend": 26.62,
       "images": [
-        "https://assets.tcgdex.net/de/swsh/swsh10/TG21/low.webp",
-        "https://assets.tcgdex.net/en/swsh/swsh10/TG21/low.webp",
-        "https://images.pokemontcg.io/swsh10tg/TG21.png"
+        "https://assets.tcgdex.net/de/swsh/swsh8/266/low.webp",
+        "https://assets.tcgdex.net/en/swsh/swsh8/266/low.webp",
+        "https://images.pokemontcg.io/swsh8/266.png"
       ],
       "priceNote": "Michibinder-Screenshot vom 28.12.2026",
       "list": "Gen 8",
@@ -2120,16 +2120,15 @@
       "order": 2
     },
     {
-      "id": "card-FST266",
-      "name": "Intelleon VMAX (Alternate Art)",
-      "set": "Fusionsangriff",
-      "code": "FST 266",
-      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Fusion-Strike/Inteleon-VMAX-V2",
-      "trend": 26.62,
+      "id": "836210",
+      "name": "Caesurio",
+      "set": "Schwarze Blitze",
+      "code": "BLK 143",
+      "url": "https://www.cardmarket.com/de/Pokemon/Products/Singles/Black-Bolt/Bisharp-V2-BLK143",
+      "trend": 9.56,
       "images": [
-        "https://assets.tcgdex.net/de/swsh/swsh8/266/low.webp",
-        "https://assets.tcgdex.net/en/swsh/swsh8/266/low.webp",
-        "https://images.pokemontcg.io/swsh8/266.png"
+        "https://assets.tcgdex.net/de/sv/sv10.5b/143/low.webp",
+        "https://assets.tcgdex.net/en/sv/sv10.5b/143/low.webp"
       ],
       "priceNote": "Michibinder-Screenshot vom 28.12.2026",
       "list": "Gen 8",
